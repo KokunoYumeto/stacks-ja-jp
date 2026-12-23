@@ -1,0 +1,334 @@
+English	word	source	sentences with the English term	places of each word	tag	label
+category	圏	安藤 9	10092	圏 8339	0014	categories-definition-category
+category fibred in groupoids	亜群をファイバーとする圏	no place found	380	亜群をファイバーとする圏 309	003T	categories-definition-fibred-groupoids
+choice of pullbacks	引き戻しの選択	PF 30 « cleavage »	26	引き戻しの選択 13	02XN	categories-definition-pullback-functor-fibred-category
+cocontinuous	余連続	no place found	333	余連続 265	00XJ	sites-definition-cocontinuous
+coequalizer	余等化子	no place found	141	余等化子 109	002A	categories-definition-coequalizers
+cofiltered	余フィルター付き	no place found	121	余フィルター 83, 余フィルター付き 11	04AZ	categories-definition-codirected
+cofinal	共終	小林 24	132	共終 106	04E6	categories-definition-cofinal
+colimit	余極限	PP 4 ; 安藤 255 「順極限」	1869	余極限 1481	002F	categories-definition-colimit
+connected component	連結成分	斎藤R 2	237	連結成分 203	027I	exercises-definition-connected-component
+constructible	構成可能	斎藤RP 1	674	構成可能 584	005G	topology-definition-constructible
+continuous functor	連続関手	no place found	92	連続関手 84	00WV	sites-definition-continuous
+coproduct	余積	PM 9	158	余積 124	04AO	categories-definition-coproducts
+covering	被覆	SGA4½ 2	4152	被覆 3554	00VH	sites-definition-site
+descent datum	降下データ	PF 51 « descent data »	366	降下データ 307	03O7	etale-cohomology-definition-descent-datum
+directed set	有向集合	安藤 378	169	有向集合 143	00D3	categories-definition-directed-set
+direct image	順像 ; 押し出し（サイクル）	小林 5	736	順像 402, 押し出し 155	008C	sheaves-section-presheaves-functorial
+effective descent datum	有効な降下データ	no place found	23	有効 19	023Z	descent-definition-effective
+equalizer	等化子	小林 24 「差核」	413	等化子 341	0028	categories-definition-equalizers
+equivalence of categories	圏同値	安藤 191	279	圏同値 151, 圏の同値 67	001J	categories-definition-equivalence-categories
+essentially surjective	本質的全射	安藤 388	134	本質的全射 106, 本質的に全射 5	001C	categories-definition-faithful
+extension by zero	零による延長	no place found	30	零による延長 25	009Z	sheaves-section-open-immersions
+fibred category	ファイバー圏	PF 1	169	ファイバー圏 146	02XM	categories-definition-fibred-category
+fibre product	ファイバー積	安藤 184	1054	ファイバー積 825	001V	categories-definition-fibre-products
+filtered	フィルター付き（圏、余極限） ; フィルトレーション付き（対象）	水野 8 ; PP 1 「フィルター圏」	980	フィルター余極限 445, フィルトレーション付き 220, フィルター付き 39	002V	categories-definition-directed
+full subcategory	充満部分圏	PP 4	412	充満部分圏 332	001D	categories-definition-subcategory
+fully faithful	充満忠実	PF 41	536	充満忠実 451	001C	categories-definition-faithful
+functor	関手	安藤 7	7760	関手 6384	001B	categories-definition-functor
+generalization	一般化	no place found	225	一般化 187	027H	exercises-definition-closed
+generic point	生成点	PH 5	1152	生成点 967	004X	topology-definition-generic-point
+gerbe	gerbe	no place found	181	gerbe 157	06QC	stacks-morphisms-definition-gerbe
+groupoid	亜群	PF 36	1987	亜群 1715	0018	categories-definition-groupoid
+hypercovering	超被覆	no place found	326	超被覆 269	09VU	hypercovering-definition-hypercovering-variant
+inverse image	引き戻し	三枝 8 「逆像」	83	引き戻し 50, 逆像 9	008C	sheaves-section-presheaves-functorial
+inverse system	逆系	安藤 374	658	逆系 543	0031	categories-definition-directed-system
+irreducible component	既約成分	数学74 9	1271	既約成分 1088	027G	exercises-definition-irreducible-component
+left adjoint	左随伴	PP 12	386	左随伴 306	0037	categories-definition-adjoint
+left exact	左完全	安藤 47	174	左完全 133	0034	categories-definition-exact
+limit	極限	安藤 10 「射影極限」	2275	極限 1825	002E	categories-definition-limit
+localization of a site	サイトの局所化	no place found	52	局所化 41	00XZ	sites-section-localize
+locally ringed space	局所環付き空間	PR 1	151	局所環付き空間 135	01HB	schemes-definition-locally-ringed-space
+monoidal category	モノイド圏	安藤 53 「モノイダル」	103	モノイド圏 81, モノイダル圏 2	0FFK	categories-definition-monoidal-category
+morphism of topoi	トポスの射	no place found	298	トポスの射 219	00XA	sites-definition-topos
+natural transformation	自然変換	安藤 186	58	自然変換 46	001I	categories-definition-transformation-functors
+nowhere dense	至る所疎	no place found	99	至る所疎 75, 疎 1	03HN	topology-definition-nowhere-dense
+opposite category	反対圏	PK 7	16	反対圏 12	001M	categories-definition-opposite
+point of a topos	トポスの点	no place found	12	点 10	00Y4	sites-definition-point-topos
+presheaf	前層	PF 3	1028	前層 828	02X6	categories-definition-presheaf
+profinite	副有限	三枝 3	121	副有限 98	08ZX	topology-definition-profinite
+pushout	押し出し	安藤 365	327	押し出し 251	0026	categories-definition-pushouts
+quasi-compact	準コンパクト	SGA4½ 1	4192	準コンパクト 3648	005A	topology-definition-quasi-compact
+refinement	細分	PF 14	130	細分 110	00VT	sites-definition-morphism-coverings
+representable	表現可能	安藤 10	1806	表現可能 1424	001Q	categories-definition-representable-functor
+ringed space	環付き空間	PR 1	762	環付き空間 708	0091	sheaves-definition-ringed-space
+ringed topos	環付きトポス	no place found	54	環付きトポス 50	01D3	sites-modules-definition-ringed-topos
+setoid	セトイド	PF 2 « setoid »	105	セトイド 87	02XZ	categories-definition-setoid
+sheaf	層	安藤 66	5982	層 5002	006T	sheaves-definition-sheaf
+sheafification	層化	金城 17	480	層化 370	00WG	sites-definition-associated-sheaf
+sieve	ふるい	SGA4½ 2 「篩」	67	ふるい 57	00YX	sites-definition-sieve
+site	サイト	三枝 7	4747	サイト 3867	03NH	etale-cohomology-definition-site
+skyscraper sheaf	摩天楼層	小林 28	31	摩天楼層 23	009A	sheaves-definition-skyscraper-sheaf
+sober	ソバー	PS 8 « sober »	104	ソバー 45	004X	topology-definition-generic-point
+specialization	特殊化	小林 26	599	特殊化 494	027H	exercises-definition-closed
+spectral space	スペクトル空間	PS 1 « spectral空間 »	100	スペクトル空間 82	08YG	topology-definition-spectral-space
+stack	スタック	PF 1	1753	スタック 1368	026F	stacks-definition-stack
+stackification	スタック化	no place found	45	スタック化 33	02ZM	stacks-section-stackify
+stack in groupoids	亜群のスタック	no place found	137	亜群のスタック 110, 亜群スタック 1	02ZI	stacks-definition-stack-in-groupoids
+stalk	茎	三枝 14	953	茎 725	040R	etale-cohomology-definition-stalk
+stratification	層別	数学76 5 「分層」	144	層別 120, 分層 4	09Y1	topology-definition-stratification
+structure sheaf	構造層	数学76 2	242	構造層 188	04HS	etale-cohomology-definition-structure-sheaf
+topos	トポス	PA 1	1233	トポス 989	00XA	sites-definition-topos
+torsor	トーサー	数学75 2 « torsor »	103	トーサー 88	02FO	cohomology-definition-torsor
+algebraic closure	代数閉包	安藤 34	188	代数閉包 165	09GS	fields-definition-algebraic-closure
+annihilator	零化イデアル	安藤 43	191	零化イデアル 161, 零化 2, 零化域 1	0H2H	modules-definition-annihilator-sheaf
+Artinian	Artin	安藤 5	302	Artin 231	00J5	algebra-definition-artinian
+associated prime	随伴素イデアル	安藤 5 「素因子」	229	随伴素イデアル 205	00LA	algebra-definition-associated
+base change	基底変換	安藤 346 ; 三枝 3 「底変換」	4029	基底変換 3184	05G4	algebra-definition-base-change
+Brauer group	Brauer 群	数学75 1	32	Brauer 群 27	074L	brauer-definition-brauer-group
+Cohen-Macaulay	Cohen--Macaulay	安藤 7	480	Cohen 419	00N3	algebra-definition-CM
+complete intersection	完全交叉	斎藤S 3 ; 数学72 8 「完全交差」	502	完全交叉 434	09Q3	dpa-definition-lci
+completion	完備化	安藤 6	1039	完備化 816	00M9	algebra-section-completion
+cotangent complex	余接複体	no place found	82	余接複体 73	08PN	cotangent-definition-cotangent-complex-ring-map
+Dedekind domain	Dedekind 整域	安藤 6	56	Dedekind 整域 51	034W	algebra-definition-dedekind-domain
+depth	深さ	安藤 7	170	深さ 141	00LI	algebra-definition-depth
+derivation	導分	小林 28	127	導分 101	00RN	algebra-definition-derivation
+discrete valuation ring	離散付値環	安藤 6	510	離散付値環 432	00IE	algebra-definition-value-group
+divided power structure	分割冪構造	no place found	115	分割冪構造 91, 分割冪 2	07GL	dpa-definition-divided-powers
+domain	整域	安藤 2	877	整域 770	09FE	fields-definition-domain
+embedded associated prime	埋め込まれた随伴素イデアル	安藤 91 「非孤立素因子」	41	埋め込まれた 35	02M5	algebra-definition-embedded-primes
+excellent	優秀	安藤 2	85	優秀 73	07QT	more-algebra-definition-excellent
+faithfully flat	忠実平坦	安藤 55	599	忠実平坦 477	00HB	algebra-definition-flat
+finite locally free	有限局所自由	SGA4½ 5 「有限階数局所自由」	1118	有限局所自由 923	00NW	algebra-definition-locally-free
+finite presentation	有限表示	安藤 64	3281	有限表示 2784	00F3	algebra-definition-finite-type
+finite ring map	有限環準同型	no place found	85	有限環準同型 60, 有限 14	0563	algebra-definition-finite-ring-map
+finite type	有限型	安藤 40	4879	有限型 4299	00F3	algebra-definition-finite-type
+flat	平坦	安藤 9	6788	平坦 5706	00HB	algebra-definition-flat
+fraction field	分数体	安藤 27 「分数体」、「商体」	655	分数体 549	09FJ	fields-example-quotient-field
+free module	自由加群	安藤 5	283	自由加群 208, 自由 10	01D9	more-algebra-definition-simple-functors
+Galois extension	Galois 拡大	斎藤R 1	85	Galois 拡大 77	09I0	fields-definition-galois
+going down	下降（性）	安藤 6 「下降定理」	104	下降 64	00HV	algebra-definition-going-up-down
+going up	上昇（性）	安藤 6 「上昇定理」	52	上昇 40	00HV	algebra-definition-going-up-down
+Gorenstein	Gorenstein	安藤 7	272	Gorenstein 241	0AWW	duality-definition-gorenstein
+G-ring	G-環	no place found	148	G-環 123, G 環 4	07GH	more-algebra-definition-G-ring
+height	高さ	安藤 146	119	高さ 97	00KF	algebra-definition-height
+henselian	Hensel 的（環） ; Hensel（環）	安藤 257 « Hensel »	403	Hensel 346	04GF	algebra-definition-henselian
+henselization	Hensel 化	安藤 293	180	Hensel 化 142	04GQ	algebra-definition-henselization
+injective module	入射加群	安藤 5	48	入射加群 31, 入射的加群 3, 単射加群 2	0A5R	more-algebra-section-injective-dimension
+integral closure	整閉包	安藤 2	376	整閉包 320	00GP	algebra-definition-integral-closure
+integrally closed	整閉	安藤 6 「整閉整域」	65	整閉 59	00GP	algebra-definition-integral-closure
+integral ring map	整（な環準同型）	安藤 6 「整拡大」	638	整 551	00GI	algebra-definition-integral-ring-map
+Jacobson	Jacobson 環	安藤 20 「Jacobson根基」	331	Jacobson 276	01P2	properties-definition-jacobson
+Japanese	日本環	no place found	51	日本環 30, 日本 18	032F	algebra-definition-N
+Koszul complex	Koszul 複体	安藤 7	135	Koszul 複体 106, Koszul 1	062K	modules-definition-koszul
+Krull dimension	Krull 次元	安藤 6	25	Krull 次元 20	00KE	algebra-definition-Krull
+length	長さ	安藤 80	529	長さ 327	02LY	algebra-definition-length
+localization	局所化	安藤 2	1236	局所化 986	00CO	algebra-definition-localization
+local ring	局所環	安藤 2	2462	局所環 2086	07BI	algebra-definition-local-ring
+Mittag-Leffler	Mittag-Leffler	安藤 9	218	Mittag 190	0595	algebra-definition-ML-system
+module of differentials	微分加群	SGA4½ 11	221	微分加群 69	07BK	algebra-definition-differentials
+multiplicative subset	乗法的部分集合	安藤 57 「積閉集合」	158	乗法的部分集合 133	00CN	algebra-definition-multiplicative-subset
+Nagata	永田環	no place found	239	永田 223	033S	properties-definition-nagata
+naive cotangent complex	素朴な余接複体	no place found	146	素朴な余接複体 110	07BN	algebra-definition-naive-cotangent-complex
+Noetherian	Noether	安藤 2	3778	Noether 3363	00FM	algebra-section-Noetherian
+normal domain	正規整域	安藤 6 「整閉整域」	160	正規整域 141	0309	algebra-definition-domain-normal
+perfect field	完全体	安藤 37	26	完全体 21	030Y	algebra-definition-perfect
+prime ideal	素イデアル	安藤 2	641	素イデアル 561	00DY	algebra-section-spectrum-ring
+principal ideal domain	単項イデアル整域（PID）	安藤 21	41	単項イデアル整域 21, PID 16	034U	algebra-definition-PID
+projective module	射影加群	安藤 5	129	射影加群 105, 射影 2	05CE	algebra-definition-projective
+purely inseparable	純非分離的	三枝 25 「純非分離」	280	純非分離 217, 純非分離的 26	09HE	fields-definition-purely-inseparable
+quasi-regular sequence	準正則列	安藤 299	67	準正則列 54	061P	algebra-definition-quasi-regular-sequence
+ramification index	分岐指数	斎藤S 2	60	分岐指数 49	09E4	more-algebra-definition-extension-discrete-valuation-rings
+reduced ring	被約環	安藤 19 「被約」	40	被約環 37, 被約 1	00GV	algebra-definition-ring-normal
+Rees algebra	Rees 代数	中島 677	34	Rees 代数 22	052Q	algebra-definition-blow-up
+regular local ring	正則局所環	安藤 2	206	正則局所環 173	00KU	algebra-definition-regular-local
+regular sequence	正則列	安藤 2	358	正則列 288	00LF	algebra-definition-regular-sequence
+residue field	剰余体	安藤 67	852	剰余体 693	07BI	algebra-definition-local-ring
+separable	分離的	安藤 35	912	分離 466, 分離的 295	09H1	fields-definition-separable
+skew field	斜体	SGA4½ 17	38	斜体 32	0740	brauer-definition-skew-field
+spectrum	スペクトル	三枝 12 「スペクトラム」	760	スペクトル 593	00DZ	algebra-definition-spectrum-ring
+standard open	標準開集合	PH 14 「基本開集合」	190	標準開集合 129, 標準開 18	00E1	algebra-definition-Zariski-topology
+strict henselization	強 Hensel 化	三枝 23 「強ヘンゼル化」	180	強 Hensel 化 143	04GQ	algebra-definition-henselization
+support	台	安藤 68	805	台 641	00L1	algebra-definition-support-module
+system of parameters	パラメータ系	小林 27 「パラメータ系」、「巴系」	81	パラメータ系 64	00KU	algebra-definition-regular-local
+torsion free	捩れなし ; 捩れをもたない	加塩 8 「ねじれ」	166	捩れなし 59, 捩れをもたない 40, 捩れのない 15, 捩れがない 3	0AVR	divisors-definition-torsion
+transcendence degree	超越次数	安藤 6	100	超越次数 82	030G	fields-definition-transcendence-degree
+uniformizer	一意化元	斎藤R 2 「素元」	115	一意化元 92	09DZ	algebra-definition-uniformizer
+unique factorization domain	一意分解整域（UFD）	安藤 24	76	UFD 58, 一意分解整域 10	034S	algebra-definition-UFD
+universally catenary	普遍鎖状	安藤 112 「強鎖状」	164	普遍鎖状 134	00NL	algebra-definition-universally-catenary
+valuation ring	付値環	安藤 6	298	付値環 238	00I9	algebra-definition-valuation-ring
+weakly associated prime	弱随伴素イデアル	no place found	35	弱随伴素イデアル 31	0547	algebra-definition-weakly-associated
+weakly étale	弱エタール	no place found	150	弱エタール 128	092B	more-algebra-definition-weakly-etale
+abelian category	アーベル圏	PA 1	646	アーベル圏 580	0109	homology-definition-abelian-category
+acyclic	非輪状	安藤 166	381	非輪状 328	010Z	homology-definition-quasi-isomorphism
+classical generator	古典的生成対象	no place found	20	古典的生成対象 19	09SJ	derived-definition-generators
+cokernel	余核	安藤 10	567	余核 440	0106	homology-definition-kernel
+compact object	コンパクト対象	PB 2	118	コンパクト対象 104	07LS	derived-definition-compact-object
+complex	複体	安藤 7	6935	複体 5527	010V	homology-section-complexes
+cone	錐	小林 25 「写像錐」	268	錐 202	014E	derived-definition-cone
+coskeleton	余骨格	no place found	24	余骨格 19	0AMA	simplicial-section-coskeleton
+derived category	導来圏	三枝 14	2195	導来圏 1609	05RU	derived-definition-unbounded-derived-category
+derived functor	導来関手	安藤 7	266	導来関手 198	0157	derived-definition-derived-functor
+derived tensor product	導来テンソル積	no place found	107	導来テンソル積 78	06YH	cohomology-definition-derived-tor
+differential graded algebra	微分次数付き代数	金城 19	319	微分次数付き代数 272	061V	dga-definition-dga
+differential graded module	微分次数付き加群	no place found	102	微分次数付き加群 78	09JI	dga-definition-dgm
+distinguished triangle	完全三角形	PB 1 「完全三角」	1105	完全三角 799	09K8	dga-definition-distinguished-triangle
+double complex	二重複体	安藤 7	238	二重複体 163	012Y	homology-definition-double-complex
+dualizing complex	双対化複体	安藤 285 「双対複体」	671	双対化複体 560	0A87	duality-definition-dualizing-scheme
+enough injectives	十分な入射対象をもつ	安藤 171 「入射対象」	109	入射対象 102	0138	homology-definition-enough-injectives
+exact couple	完全対	安藤 384	17	完全対 15	011Q	homology-definition-exact-couple
+filtration	フィルトレーション	三枝 40	478	フィルトレーション 354, フィルター 5	0121	homology-definition-filtered
+finite tor dimension	有限 Tor 次元	no place found	148	有限 Tor 次元 111, Tor 次元 4	08CG	cohomology-definition-tor-amplitude
+homotopy colimit	ホモトピー余極限	PB 3	36	ホモトピー余極限 28	090Z	derived-definition-derived-colimit
+homotopy equivalence	ホモトピー同値	安藤 167	104	ホモトピー同値 80	010X	homology-definition-homotopy-equivalent
+injective hull	入射包絡	安藤 7	82	入射包絡 62, 入射包 7	08Y2	dualizing-definition-injective-hull
+injective resolution	入射分解	安藤 7	171	入射分解 134	013I	derived-definition-injective-resolution
+kernel	核	安藤 10	1640	核 1327	0106	homology-definition-kernel
+K-flat	K-平坦	no place found	328	K-平坦 250	06Y9	cohomology-definition-K-flat
+K-injective	K-入射的	no place found	377	K-入射的 188, K-入射 121	070H	derived-definition-K-injective
+local cohomology	局所コホモロジー	安藤 8	237	局所コホモロジー 166	0DWP	local-cohomology-section-introduction
+perfect complex	完全複体 ; 完全対象	no place found	697	完全対象 334, 完全複体 243	08CM	cohomology-definition-perfect
+pseudo-coherent	擬連接	no place found	653	擬連接 575	08CB	cohomology-definition-pseudo-coherent
+quasi-isomorphism	擬同型	安藤 177	909	擬同型 695, 準同型 5	010Z	homology-definition-quasi-isomorphism
+Serre subcategory	Serre 部分圏	no place found	216	Serre 部分圏 183	02MO	homology-definition-serre-subcategory
+shift	シフト	PB 1	156	シフト 123	09MG	homology-definition-graded-shift
+short exact sequence	短完全列	安藤 47	1951	短完全列 1309	010E	homology-definition-exact
+simplicial object	単体的対象	PM 3 「単体的集合」	353	単体的対象 303	016A	simplicial-definition-simplicial-object
+snake lemma	蛇の補題	安藤 162	72	蛇の補題 48	010H	homology-lemma-snake
+spectral sequence	スペクトル系列	安藤 10	789	スペクトル系列 601	011N	homology-definition-spectral-sequence
+split	分裂（する）	安藤 165 「分裂完全列」	523	分裂 353	010F	homology-definition-ses-split
+tor amplitude	Tor 振幅	no place found	311	Tor 振幅 222, 振幅 35	08CG	cohomology-definition-tor-amplitude
+total complex	全複体	安藤 191	87	全複体 61	012Z	homology-definition-associated-simple-complex
+triangulated category	三角圏	PB 1	403	三角圏 335	0145	derived-definition-triangulated-category
+truncation	切断	no place found	118	切断 83	0118	homology-section-truncations
+abelian variety	アーベル多様体	斎藤G 3	47	アーベル多様体 36	03RO	groupoids-definition-abelian-variety
+affine morphism	アフィン射	三枝 22	316	アフィン射 146, アフィン 130	01S6	morphisms-definition-affine
+affine scheme	アフィンスキーム	PF 7	1612	アフィンスキーム 1387	01HW	schemes-definition-affine-scheme
+ample	豊富	数学72 2	545	豊富 469	01PS	properties-definition-ample
+big site	大サイト	no place found	335	大 299	020T	topologies-definition-big-small-Zariski
+birational	双有理	数学72 4	135	双有理 124	01RO	morphisms-definition-birational
+blowing up	ブローアップ	三枝 53	972	ブローアップ 806	01OG	divisors-definition-blow-up
+Chow group	Chow 群	三枝 28	91	Chow 群 79	02RW	chow-definition-rational-equivalence
+closed immersion	閉埋め込み	三枝 15	1740	閉埋め込み 1359	0ANP	formal-spaces-definition-closed-immersion
+closed subscheme	閉部分スキーム	三枝 28	1581	閉部分スキーム 1228	01IO	schemes-definition-immersion
+coherent sheaf	連接層	小林 5	531	連接層 291, 連接加群 145, 連接 11	01BV	modules-definition-coherent
+conormal sheaf	余法層	no place found	138	余法層 93, 余法 10	01R2	morphisms-definition-conormal-sheaf
+curve	曲線	三枝 1	922	曲線 790	0A23	varieties-definition-curve
+cycle	サイクル	三枝 28	465	サイクル 372	02QR	chow-definition-cycles
+different	差イデアル	no place found	404	差イデアル 72	0BW4	discriminant-definition-different
+dominant	支配的	数学74 3	201	支配的 165	01RJ	morphisms-definition-dominant
+effective Cartier divisor	有効 Cartier 因子	斎藤RP 7 「Cartier因子」	570	有効 Cartier 因子 479, 有効 1	01WR	divisors-definition-effective-Cartier-divisor
+equivalence relation	同値関係	安藤 14	284	同値関係 221	022P	groupoids-definition-equivalence-relation
+étale	エタール	SGA4½ 1	7477	エタール 6206	00U1	algebra-definition-etale
+étale neighbourhood	エタール近傍	SGA4½ 14	487	エタール近傍 375	03PO	etale-cohomology-definition-geometric-point
+exceptional divisor	例外因子	数学74 9	94	例外因子 65	01OG	divisors-definition-blow-up
+fibre	ファイバー	SGA4½ 3	3614	ファイバー 2976	01K0	schemes-definition-fibre
+first Chern class	第一 Chern 類	斎藤RP 1 「Chern類」	25	第一 Chern 類 20	0FDW	chow-definition-first-chern-class
+flattening stratification	平坦化層別	no place found	13	平坦化層別 10, 平坦化分層 3	05P7	flat-definition-flattening-stratification
+formally smooth	形式的に滑らか	no place found	409	形式的に滑らか 335	02H0	more-morphisms-definition-formally-smooth
+fppf covering	fppf 被覆	PF 6 « fppf »	320	fppf 被覆 270, 被覆 1	021M	topologies-definition-fppf-covering
+fpqc covering	fpqc 被覆	PF 8	346	fpqc 被覆 302, 被覆 3	03NW	etale-cohomology-definition-fpqc-covering
+function field	関数体	SGA4½ 15	112	関数体 94	01RW	morphisms-definition-function-field
+genus	種数	三枝 17	341	種数 288	0BY7	curves-definition-genus
+geometrically irreducible	幾何学的既約	SGA4½ 23	222	幾何学的既約 134, 幾何学的に既約 66	0DMU	spaces-over-fields-definition-geometrically-irreducible
+geometric quotient	幾何学的商	no place found	4	幾何学的商 3	04AE	groupoids-quotients-definition-geometric
+groupoid scheme	亜群スキーム	no place found	192	亜群スキーム 165	0231	groupoids-definition-groupoid
+group scheme	群スキーム	三枝 12	245	群スキーム 202	022S	groupoids-definition-group-scheme
+Hilbert polynomial	Hilbert 多項式	安藤 142	59	Hilbert 多項式 48	09CA	algebra-definition-hilbert-polynomial
+immersion	埋め込み	三枝 8 「開埋め込み」	3260	埋め込み 2629	01IO	schemes-definition-immersion
+infinitesimal	無限小	李 3	139	無限小 112	04EW	more-morphisms-section-thickenings
+integral scheme	整スキーム	三枝 29	167	整スキーム 151	01OK	properties-definition-integral
+intersection number	交点数	数学72 4	25	交点数 17, 交叉数 2	0EDF	spaces-over-fields-definition-intersection-number
+intersect properly	固有に交わる	no place found	55	固有に交わ 46	0AZQ	intersection-definition-proper-intersection
+invertible sheaf	可逆層	SGA4½ 12	683	可逆層 351, 可逆加群 196, 可逆 2	01CS	modules-definition-invertible
+local complete intersection	局所完全交叉	斎藤S 3 「完全交叉」	316	局所完全交叉 270	09Q3	dpa-definition-lci
+minimal model	極小モデル	数学72 4	44	極小モデル 37	0C2V	models-definition-minimal-model
+node	節点	小林 24 「結節点」	62	節点 50	0C1W	curves-definition-multicross
+normal bundle	法束	金城 14	14	法束 11	0636	divisors-definition-normal-cone
+normal cone	法錐	no place found	10	法錐 5	0636	divisors-definition-normal-cone
+normal crossings divisor	正規交差因子	数学74 9	33	正規交差因子 30	0BSF	etale-definition-normal-crossings
+normalization	正規化	安藤 6	411	正規化 339	035N	morphisms-definition-normalization
+open immersion	開埋め込み	三枝 8	783	開埋め込み 631	01HE	schemes-definition-immersion-locally-ringed-spaces
+open subscheme	開部分スキーム	数学74 9	820	開部分スキーム 668	01IO	schemes-definition-immersion
+Picard group	Picard 群	三枝 15	97	Picard 群 80	01CX	modules-definition-pic
+principal homogeneous space	主等質空間	no place found	30	主等質空間 24	049A	groupoids-definition-principal-homogeneous-space
+projective space	射影空間	小林 3	102	射影空間 79	01NF	constructions-definition-projective-space
+proper	固有	三枝 15	2816	固有 2272	0AM6	formal-spaces-definition-proper
+quasi-coherent	準連接	SGA4½ 6	3463	準連接 2887, 擬連接 2	07IS	crystalline-definition-modules
+quasi-finite	準有限	no place found	1227	準有限 1037	00PL	algebra-definition-quasi-finite
+quasi-projective	準射影的	数学75 2 「準射影」	86	準射影的 63, 準射影 10	01VW	morphisms-definition-quasi-projective
+quasi-separated	準分離的	三枝 22	1674	準分離 772, 準分離的 682	0AJ7	formal-spaces-definition-separated
+rationally equivalent	有理同値	三枝 28	59	有理同値 49	02RW	chow-definition-rational-equivalence
+rational map	有理写像	小林 5	69	有理写像 62	01RS	morphisms-definition-rational-map
+regular immersion	正則埋め込み	三枝 28	142	正則埋め込み 108	063J	divisors-definition-regular-immersion
+relative dimension	相対次元	斎藤W 5	502	相対次元 433	0DRL	stacks-geometry-definition-relative-dimension-for-stacks
+relative dualizing complex	相対双対化複体	no place found	98	相対双対化複体 84	0E2T	duality-definition-relative-dualizing-complex
+resolution of singularities	特異点解消	斎藤53 10	28	特異点解消 26	0BGK	resolve-definition-resolution
+scheme	スキーム	SGA4½ 1	19007	スキーム 16680	01IJ	schemes-definition-scheme
+scheme theoretic image	スキーム論的像	no place found	264	スキーム論的像 213	01R7	morphisms-definition-scheme-theoretic-image
+semistable reduction	半安定還元	三枝 1	57	半安定還元 47	0CDH	models-definition-semistable
+separated	分離的	SGA4½ 1	1895	分離的 1122, 分離 484	01KK	schemes-definition-separated
+smooth	滑らか	三枝 15	3721	滑らか 3108	00T2	algebra-definition-smooth
+Stein factorization	Stein 分解	no place found	42	Stein 分解 24	03GX	more-morphisms-section-stein-factorization
+strict transform	狭義変換	数学74 9	234	狭義変換 183	080D	divisors-definition-strict-transform
+syntomic	syntomic	no place found	475	syntomic 410	00SL	algebra-definition-lci
+thickening	肥厚化	no place found	810	肥厚化 695	04EX	more-morphisms-definition-thickening
+trace map	トレース写像	三枝 27 「トレース射」	109	トレース写像 80	0AWG	duality-section-trace
+universal homeomorphism	普遍同相射	no place found	236	普遍同相射 195	04DD	morphisms-definition-universal-homeomorphism
+universally closed	普遍閉	小林 27 「普遍的閉」	375	普遍閉 324	01KB	schemes-definition-universally-closed
+universally injective	普遍単射	no place found	360	普遍単射 285	01S3	morphisms-definition-universally-injective
+unramified	不分岐	三枝 5	933	不分岐 810	00UT	algebra-definition-unramified
+valuative criterion	付値判定法	小林 27	201	付値判定法 170	01KA	schemes-section-valuative-criterion-universal-closedness
+variety	多様体	三枝 2 「代数多様体」	990	多様体 782	03RE	etale-cohomology-definition-variety
+vector bundle	ベクトル束	SGA4½ 3	87	ベクトル束 70	01M2	constructions-definition-vector-bundle
+very ample	非常に豊富	数学75 1	53	非常に豊富 49	01VM	morphisms-definition-very-ample
+Weil divisor	Weil 因子	no place found	85	Weil 因子 69	0BE2	divisors-definition-Weil-divisor
+{\v C}ech complex	Čech 複体	安藤 250	230		01ED	cohomology-section-cech
+cohomology with compact support	コンパクト台コホモロジー	三枝 3	28	コンパクト台 22	0GJZ	more-etale-definition-cohomology-compact-support
+constructible sheaf	構成可能層	斎藤RP 2	178	構成可能層 85, 構成可能 61	03RW	etale-cohomology-definition-constructible
+crystal	クリスタル	李 1	59	クリスタル 54	07IS	crystalline-definition-modules
+crystalline site	結晶サイト	李 1 「クリスタリンサイト」	28	結晶サイト 22	07IG	crystalline-definition-crystalline-site
+cycle class	サイクル類	三枝 28	39	サイクル類 30	0FHA	weil-section-axioms
+de Rham complex	ド・ラーム複体	小林 26 「ド・ラム複体」	84	ド・ラーム複体 58	0FKQ	modules-definition-de-rham-complex-morphism-ringed-spaces
+étale cohomology	エタール・コホモロジー	斎藤E 1	339	エタール・コホモロジー 259	03N2	etale-cohomology-section-introduction
+finite locally constant	有限局所定数	斎藤E 5 「局所定数層」	48	有限局所定数 41	03RU	etale-cohomology-definition-finite-locally-constant
+Fourier-Mukai functor	Fourier--Mukai 関手	no place found	41	Fourier-Mukai 関手 31	0FYQ	equiv-definition-fourier-mukai-functor
+Frobenius	Frobenius	安藤 2	108	Frobenius 83	03SM	varieties-definition-absolute-frobenius
+fundamental group	基本群	数学74 1	80	基本群 67	0BNC	pione-definition-fundamental-group
+Galois category	Galois 圏	斎藤R 7	17	Galois 圏 17	0BMY	pione-definition-galois-category
+Galois cohomology	Galois コホモロジー	三枝 14	12	Galois コホモロジー 10	0A2M	etale-cohomology-section-galois-cohomology
+geometric point	幾何点	SGA4½ 13 「幾何学的点」	429	幾何点 373	03PO	etale-cohomology-definition-geometric-point
+Hodge filtration	Hodge フィルトレーション	no place found	6	Hodge フィルトレーション 4	0FM8	derham-definition-hodge-filtration
+Künneth formula	Künneth 公式	三枝 28 « unneth »	36	Künneth 27	0F13	etale-cohomology-section-kunneth
+L-function	L 関数	斎藤E 4	2	関数 2	03UU	trace-section-L-function
+lisse sheaf	lisse 層	斎藤E 5 « lisse »	26	lisse 15, lisse 層 2	03UM	trace-definition-l-adic-sheaf
+locally acyclic	局所非輪状	no place found	15	局所非輪状 14	0GJP	etale-cohomology-definition-locally-acyclic
+pro-étale	pro-エタール	no place found	156	pro-エタール 124, プロエタール 10	0966	proetale-section-introduction
+proper base change	固有基底変換	三枝 24 「固有底変換」	64	固有基底変換 52	095T	etale-cohomology-theorem-proper-base-change
+trace formula	トレース公式	三枝 28 「跡公式」	48	トレース公式 32	03SJ	trace-section-trace-formula
+w-contractible	w-可縮	no place found	26	w-可縮 24	0981	proetale-definition-w-contractible
+Weil cohomology theory	Weil コホモロジー理論	no place found	74	Weil コホモロジー理論 63	0FI2	weil-definition-weil-cohomology-theory
+adic	adic	数学76 2	297	adic 234, 進 19	0GBR	formal-spaces-definition-adic-homomorphism
+algebraic space	代数空間	数学76 4	6599	代数空間 5967	025Y	spaces-definition-algebraic-space
+algebraic stack	代数スタック	水野 7 「代数的スタック」	1674	代数スタック 1461	072R	stacks-introduction-definition-algebraic-stack
+algebraization	代数化	no place found	121	代数化 93	0EI6	algebraization-section-introduction
+categorical moduli space	圏論的モジュライ空間	no place found	32	圏論的モジュライ空間 30	0DUG	stacks-more-morphisms-definition-categorical-quotient
+coarse quotient	粗商	数学72 7 「粗モジュライ」	5	粗商 4	04A2	groupoids-quotients-definition-coarse
+decent	良好	our own	515	良好 426	03I8	decent-spaces-definition-very-reasonable
+deformation	変形	青木 2	594	変形 478	08KX	defos-section-introduction
+Deligne-Mumford stack	Deligne--Mumford スタック	斎藤RP 9	77	Deligne-Mumford スタック 57	03YO	algebraic-definition-deligne-mumford
+diagonal	対角射	水野 4	633	対角 507	01KK	schemes-definition-separated
+formal algebraic space	形式代数空間	数学76 4	526	形式代数空間 481	0AIM	formal-spaces-definition-formal-algebraic-space
+formal modification	形式的修正	no place found	45	形式的修正 28, 形式修正 2	0GDK	restricted-definition-formal-modification
+formal scheme	形式スキーム	数学76 1	63	形式スキーム 53	0AHY	formal-spaces-section-formal-schemes-EGA
+Hilbert functor	Hilbert 関手	数学72 7 「Hilbertスキーム」	9	Hilbert 関手 6	0CZY	quot-situation-hilb
+ideal of definition	定義イデアル	数学76 2	260	定義イデアル 228	07E8	more-algebra-definition-topological-ring
+inertia	惰性（スタック、群）	斎藤53 5	96	惰性 73	04Z2	categories-section-inertia
+limit preserving	極限を保つ ; 極限保存	no place found	198	極限を保 111, 極限保存 61	07XL	artin-definition-limit-preserving
+moduli stack	モジュライスタック	水野 1	44	モジュライスタック 25, モジュライ 2	0E77	moduli-curves-definition-deligne-mumford
+obstruction	障害	青木 4	137	障害 108	07YG	artin-definition-obstruction-theory
+openness of versality	versal 性の開性	no place found	60	versal 性の開性 50, 開性 2	07XQ	artin-definition-openness-versality
+open subspace	開部分空間	no place found	502	開部分空間 410	02YU	spaces-definition-immersion
+Picard functor	Picard 関手	no place found	17	Picard 関手 15	0B9L	pic-definition-picard-functor
+presentation	表示	no place found	3912	表示 3270	04TI	algebraic-definition-presentation
+prorepresentable	プロ表現可能	no place found	79	プロ表現可能 67	06GX	formal-defos-definition-prorepresentable
+Quot functor	Quot 関手	青木 2 « Quot »	16	Quot 関手 12, Quot 2	09TR	quot-situation-quot
+quotient stack	商スタック	水野 7	135	商スタック 110	044Q	spaces-groupoids-definition-quotient-stack
+representable by algebraic spaces	代数空間によって表現可能	no place found	586	代数空間によって表現可能 453	02ZW	algebraic-definition-representable-by-algebraic-spaces
+residual gerbe	剰余 gerbe	no place found	63	剰余 gerbe 50	06MU	stacks-properties-definition-residual-gerbe
+rig-étale	rig-エタール	no place found	100	rig-エタール 88	0AQM	restricted-definition-rig-etale
+stabilizer	安定化群	数学72 7	74	安定化群 62, 安定化部分群 2	0236	groupoids-definition-stabilizer-groupoid
+stable curve	安定曲線	数学72 1	25	安定曲線 23	0E75	moduli-curves-definition-stable
+tangent space	接空間	金城 8	132	接空間 113	06IG	formal-defos-definition-tangent-space
+topologically nilpotent	位相的冪零	no place found	52	位相的冪零 40	0AMV	formal-spaces-definition-weakly-admissible
+versal	versal	no place found	207	versal 184	0CXJ	artin-definition-versal-formal-object

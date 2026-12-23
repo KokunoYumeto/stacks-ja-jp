@@ -1,0 +1,374 @@
+% 日本語版の付録：用語集。索引の後、最後の \bibliography{my} の前に置く。プリアンブルに \usepackage{longtable} が要る。
+\chapter*{日本語版の付録：用語集}
+\phantomsection
+\label{appendix-glossary}
+
+\noindent
+この付録は Stacks Project の本文ではない。主な用語について、原文の英語、本訳で用いる語、その語が見られる日本語の文献を示す。英語の欄から本書の定義へ、タグから Stacks Project のサイトの同じ定義へ移ることができる。訳語が二つ並ぶときは、先の語を優先する。すべての用語を挙げたものではない。
+
+\medskip\noindent
+文献の後の数は、ウェブで公開されている PDF のページ番号である（雑誌の印刷ページではない）。文献が別の語を使うときは、その語をかぎ括弧で示す。「---」は用例を確かめていない語で、本訳で作った語も含まれる。記法については\hyperref[appendix-notation]{次の付録}を見よ。
+
+\medskip\noindent
+\textbf{文献。}
+安藤：安藤遼哉『可換環論』（講義ノート、2026年）；
+三枝：三枝洋一「エタールコホモロジーと $\ell$ 進表現」；
+SGA4$\frac12$：「Cohomologie étale : les points de départ」の Ryo Ishizuka による和訳（2021年）；
+小林：小林正典『代数幾何入門講義』見本（目次と索引を含む）；
+斎藤E、斎藤G、斎藤53、斎藤RP、斎藤R、斎藤AG、斎藤S、斎藤W：斎藤毅「エタール・コホモロジーをめぐって」、「グロタンディーク」、「数論幾何における Galois 表現」（『数学』53）、「$\ell$ 進 Riemann--Roch 公式」、「剰余体が完全とは限らない局所体の分岐群」、「$\ell$ 進層の特性類と分岐について」、「剰余体が完全でない局所体の分岐」、「Hasse--Weil $L$ 関数の bad factor と weight スペクトル系列」；
+数学72、数学74、数学75、数学76：『数学』に載った尾髙悠志「$K$ 安定性と代数多様体のモジュライ問題について」（72巻）、星裕一郎「遠アーベル幾何学の進展」（74巻）、新井啓介による Poonen, \emph{Rational Points on Varieties} の書評（75巻）、Fujiwara--Kato, \emph{Foundations of Rigid Geometry} I の書評（76巻）；
+加塩：加塩朋和「代数学３」講義資料（2019年）；
+金城：金城翼「数え上げ幾何学と導来代数幾何学」；
+水野：水野雄貴 “An explicit construction of derived moduli stacks of Harder--Narasimhan filtrations”（日本語の報告）；
+青木：青木昌雄の代数スタックの変形理論についての報告；
+李：李公彦「高レベルプリズマティックおよび $q$-クリスタリンサイトについて」；
+中島：中島啓、arXiv:1612.09014（数は行番号）；
+PF、PM、PP、PB、PR、PA、PH、PS、PK：@paper3510mm によるノート「ファイバー圏とスタックの理論」、「モデル圏の理論」、「局所表示可能圏の理論」、「コンパクト生成三角圏に対する Brown の表現定理」、「可微分多様体と局所環付き空間」、「加法的層の圏と射影スキーム」、「Spectral 空間と Hochster の環構成」、「Spectral 空間と分配束の Stone 双対性」、「Kan 拡張のノート」。
+
+{\small
+\setlength{\LTleft}{0pt}\setlength{\LTright}{0pt plus 1fill}\setlength{\tabcolsep}{4pt}
+\begin{longtable}{@{}p{0.29\textwidth}p{0.07\textwidth}p{0.29\textwidth}p{0.27\textwidth}@{}}
+\textbf{英語} & \textbf{タグ} & \textbf{日本語} & \textbf{文献}\\[2pt]\hline\endhead
+\multicolumn{4}{@{}l}{\rule{0pt}{3.2ex}\textbf{圏、位相、サイトとスタック}}\\*[3pt]
+\raggedright \hyperref[categories-definition-category]{category} & \raggedright \href{https://stacks.math.columbia.edu/tag/0014}{\texttt{0014}} & \raggedright 圏 & \raggedright 安藤 9\tabularnewline
+\raggedright \hyperref[categories-definition-fibred-groupoids]{category fibred in groupoids} & \raggedright \href{https://stacks.math.columbia.edu/tag/003T}{\texttt{003T}} & \raggedright 亜群をファイバーとする圏 & \raggedright ---\tabularnewline
+\raggedright \hyperref[categories-definition-pullback-functor-fibred-category]{choice of pullbacks} & \raggedright \href{https://stacks.math.columbia.edu/tag/02XN}{\texttt{02XN}} & \raggedright 引き戻しの選択 & \raggedright PF 30 ``cleavage''\tabularnewline
+\raggedright \hyperref[sites-definition-cocontinuous]{cocontinuous} & \raggedright \href{https://stacks.math.columbia.edu/tag/00XJ}{\texttt{00XJ}} & \raggedright 余連続 & \raggedright ---\tabularnewline
+\raggedright \hyperref[categories-definition-coequalizers]{coequalizer} & \raggedright \href{https://stacks.math.columbia.edu/tag/002A}{\texttt{002A}} & \raggedright 余等化子 & \raggedright ---\tabularnewline
+\raggedright \hyperref[categories-definition-codirected]{cofiltered} & \raggedright \href{https://stacks.math.columbia.edu/tag/04AZ}{\texttt{04AZ}} & \raggedright 余フィルター付き & \raggedright ---\tabularnewline
+\raggedright \hyperref[categories-definition-cofinal]{cofinal} & \raggedright \href{https://stacks.math.columbia.edu/tag/04E6}{\texttt{04E6}} & \raggedright 共終 & \raggedright 小林 24\tabularnewline
+\raggedright \hyperref[categories-definition-colimit]{colimit} & \raggedright \href{https://stacks.math.columbia.edu/tag/002F}{\texttt{002F}} & \raggedright 余極限 & \raggedright PP 4；安藤 255 「順極限」\tabularnewline
+\raggedright \hyperref[exercises-definition-connected-component]{connected component} & \raggedright \href{https://stacks.math.columbia.edu/tag/027I}{\texttt{027I}} & \raggedright 連結成分 & \raggedright 斎藤R 2\tabularnewline
+\raggedright \hyperref[topology-definition-constructible]{constructible} & \raggedright \href{https://stacks.math.columbia.edu/tag/005G}{\texttt{005G}} & \raggedright 構成可能 & \raggedright 斎藤RP 1\tabularnewline
+\raggedright \hyperref[sites-definition-continuous]{continuous functor} & \raggedright \href{https://stacks.math.columbia.edu/tag/00WV}{\texttt{00WV}} & \raggedright 連続関手 & \raggedright ---\tabularnewline
+\raggedright \hyperref[categories-definition-coproducts]{coproduct} & \raggedright \href{https://stacks.math.columbia.edu/tag/04AO}{\texttt{04AO}} & \raggedright 余積 & \raggedright PM 9\tabularnewline
+\raggedright \hyperref[sites-definition-site]{covering} & \raggedright \href{https://stacks.math.columbia.edu/tag/00VH}{\texttt{00VH}} & \raggedright 被覆 & \raggedright SGA4$\frac12$ 2\tabularnewline
+\raggedright \hyperref[etale-cohomology-definition-descent-datum]{descent datum} & \raggedright \href{https://stacks.math.columbia.edu/tag/03O7}{\texttt{03O7}} & \raggedright 降下データ & \raggedright PF 51 ``descent data''\tabularnewline
+\raggedright \hyperref[categories-definition-directed-set]{directed set} & \raggedright \href{https://stacks.math.columbia.edu/tag/00D3}{\texttt{00D3}} & \raggedright 有向集合 & \raggedright 安藤 378\tabularnewline
+\raggedright \hyperref[sheaves-section-presheaves-functorial]{direct image} & \raggedright \href{https://stacks.math.columbia.edu/tag/008C}{\texttt{008C}} & \raggedright 順像；押し出し（サイクル） & \raggedright 小林 5\tabularnewline
+\raggedright \hyperref[descent-definition-effective]{effective descent datum} & \raggedright \href{https://stacks.math.columbia.edu/tag/023Z}{\texttt{023Z}} & \raggedright 有効な降下データ & \raggedright ---\tabularnewline
+\raggedright \hyperref[categories-definition-equalizers]{equalizer} & \raggedright \href{https://stacks.math.columbia.edu/tag/0028}{\texttt{0028}} & \raggedright 等化子 & \raggedright 小林 24 「差核」\tabularnewline
+\raggedright \hyperref[categories-definition-equivalence-categories]{equivalence of categories} & \raggedright \href{https://stacks.math.columbia.edu/tag/001J}{\texttt{001J}} & \raggedright 圏同値 & \raggedright 安藤 191\tabularnewline
+\raggedright \hyperref[categories-definition-faithful]{essentially surjective} & \raggedright \href{https://stacks.math.columbia.edu/tag/001C}{\texttt{001C}} & \raggedright 本質的全射 & \raggedright 安藤 388\tabularnewline
+\raggedright \hyperref[sheaves-section-open-immersions]{extension by zero} & \raggedright \href{https://stacks.math.columbia.edu/tag/009Z}{\texttt{009Z}} & \raggedright 零による延長 & \raggedright ---\tabularnewline
+\raggedright \hyperref[categories-definition-fibred-category]{fibred category} & \raggedright \href{https://stacks.math.columbia.edu/tag/02XM}{\texttt{02XM}} & \raggedright ファイバー圏 & \raggedright PF 1\tabularnewline
+\raggedright \hyperref[categories-definition-fibre-products]{fibre product} & \raggedright \href{https://stacks.math.columbia.edu/tag/001V}{\texttt{001V}} & \raggedright ファイバー積 & \raggedright 安藤 184\tabularnewline
+\raggedright \hyperref[categories-definition-directed]{filtered} & \raggedright \href{https://stacks.math.columbia.edu/tag/002V}{\texttt{002V}} & \raggedright フィルター付き（圏、余極限）；フィルトレーション付き（対象） & \raggedright 水野 8；PP 1 「フィルター圏」\tabularnewline
+\raggedright \hyperref[categories-definition-subcategory]{full subcategory} & \raggedright \href{https://stacks.math.columbia.edu/tag/001D}{\texttt{001D}} & \raggedright 充満部分圏 & \raggedright PP 4\tabularnewline
+\raggedright \hyperref[categories-definition-faithful]{fully faithful} & \raggedright \href{https://stacks.math.columbia.edu/tag/001C}{\texttt{001C}} & \raggedright 充満忠実 & \raggedright PF 41\tabularnewline
+\raggedright \hyperref[categories-definition-functor]{functor} & \raggedright \href{https://stacks.math.columbia.edu/tag/001B}{\texttt{001B}} & \raggedright 関手 & \raggedright 安藤 7\tabularnewline
+\raggedright \hyperref[exercises-definition-closed]{generalization} & \raggedright \href{https://stacks.math.columbia.edu/tag/027H}{\texttt{027H}} & \raggedright 一般化 & \raggedright ---\tabularnewline
+\raggedright \hyperref[topology-definition-generic-point]{generic point} & \raggedright \href{https://stacks.math.columbia.edu/tag/004X}{\texttt{004X}} & \raggedright 生成点 & \raggedright PH 5\tabularnewline
+\raggedright \hyperref[stacks-morphisms-definition-gerbe]{gerbe} & \raggedright \href{https://stacks.math.columbia.edu/tag/06QC}{\texttt{06QC}} & \raggedright gerbe & \raggedright ---\tabularnewline
+\raggedright \hyperref[categories-definition-groupoid]{groupoid} & \raggedright \href{https://stacks.math.columbia.edu/tag/0018}{\texttt{0018}} & \raggedright 亜群 & \raggedright PF 36\tabularnewline
+\raggedright \hyperref[hypercovering-definition-hypercovering-variant]{hypercovering} & \raggedright \href{https://stacks.math.columbia.edu/tag/09VU}{\texttt{09VU}} & \raggedright 超被覆 & \raggedright ---\tabularnewline
+\raggedright \hyperref[sheaves-section-presheaves-functorial]{inverse image} & \raggedright \href{https://stacks.math.columbia.edu/tag/008C}{\texttt{008C}} & \raggedright 引き戻し & \raggedright 三枝 8 「逆像」\tabularnewline
+\raggedright \hyperref[categories-definition-directed-system]{inverse system} & \raggedright \href{https://stacks.math.columbia.edu/tag/0031}{\texttt{0031}} & \raggedright 逆系 & \raggedright 安藤 374\tabularnewline
+\raggedright \hyperref[exercises-definition-irreducible-component]{irreducible component} & \raggedright \href{https://stacks.math.columbia.edu/tag/027G}{\texttt{027G}} & \raggedright 既約成分 & \raggedright 数学74 9\tabularnewline
+\raggedright \hyperref[categories-definition-adjoint]{left adjoint} & \raggedright \href{https://stacks.math.columbia.edu/tag/0037}{\texttt{0037}} & \raggedright 左随伴 & \raggedright PP 12\tabularnewline
+\raggedright \hyperref[categories-definition-exact]{left exact} & \raggedright \href{https://stacks.math.columbia.edu/tag/0034}{\texttt{0034}} & \raggedright 左完全 & \raggedright 安藤 47\tabularnewline
+\raggedright \hyperref[categories-definition-limit]{limit} & \raggedright \href{https://stacks.math.columbia.edu/tag/002E}{\texttt{002E}} & \raggedright 極限 & \raggedright 安藤 10 「射影極限」\tabularnewline
+\raggedright \hyperref[sites-section-localize]{localization of a site} & \raggedright \href{https://stacks.math.columbia.edu/tag/00XZ}{\texttt{00XZ}} & \raggedright サイトの局所化 & \raggedright ---\tabularnewline
+\raggedright \hyperref[schemes-definition-locally-ringed-space]{locally ringed space} & \raggedright \href{https://stacks.math.columbia.edu/tag/01HB}{\texttt{01HB}} & \raggedright 局所環付き空間 & \raggedright PR 1\tabularnewline
+\raggedright \hyperref[categories-definition-monoidal-category]{monoidal category} & \raggedright \href{https://stacks.math.columbia.edu/tag/0FFK}{\texttt{0FFK}} & \raggedright モノイド圏 & \raggedright 安藤 53 「モノイダル」\tabularnewline
+\raggedright \hyperref[sites-definition-topos]{morphism of topoi} & \raggedright \href{https://stacks.math.columbia.edu/tag/00XA}{\texttt{00XA}} & \raggedright トポスの射 & \raggedright ---\tabularnewline
+\raggedright \hyperref[categories-definition-transformation-functors]{natural transformation} & \raggedright \href{https://stacks.math.columbia.edu/tag/001I}{\texttt{001I}} & \raggedright 自然変換 & \raggedright 安藤 186\tabularnewline
+\raggedright \hyperref[topology-definition-nowhere-dense]{nowhere dense} & \raggedright \href{https://stacks.math.columbia.edu/tag/03HN}{\texttt{03HN}} & \raggedright 至る所疎 & \raggedright ---\tabularnewline
+\raggedright \hyperref[categories-definition-opposite]{opposite category} & \raggedright \href{https://stacks.math.columbia.edu/tag/001M}{\texttt{001M}} & \raggedright 反対圏 & \raggedright PK 7\tabularnewline
+\raggedright \hyperref[sites-definition-point-topos]{point of a topos} & \raggedright \href{https://stacks.math.columbia.edu/tag/00Y4}{\texttt{00Y4}} & \raggedright トポスの点 & \raggedright ---\tabularnewline
+\raggedright \hyperref[categories-definition-presheaf]{presheaf} & \raggedright \href{https://stacks.math.columbia.edu/tag/02X6}{\texttt{02X6}} & \raggedright 前層 & \raggedright PF 3\tabularnewline
+\raggedright \hyperref[topology-definition-profinite]{profinite} & \raggedright \href{https://stacks.math.columbia.edu/tag/08ZX}{\texttt{08ZX}} & \raggedright 副有限 & \raggedright 三枝 3\tabularnewline
+\raggedright \hyperref[categories-definition-pushouts]{pushout} & \raggedright \href{https://stacks.math.columbia.edu/tag/0026}{\texttt{0026}} & \raggedright 押し出し & \raggedright 安藤 365\tabularnewline
+\raggedright \hyperref[topology-definition-quasi-compact]{quasi-compact} & \raggedright \href{https://stacks.math.columbia.edu/tag/005A}{\texttt{005A}} & \raggedright 準コンパクト & \raggedright SGA4$\frac12$ 1\tabularnewline
+\raggedright \hyperref[sites-definition-morphism-coverings]{refinement} & \raggedright \href{https://stacks.math.columbia.edu/tag/00VT}{\texttt{00VT}} & \raggedright 細分 & \raggedright PF 14\tabularnewline
+\raggedright \hyperref[categories-definition-representable-functor]{representable} & \raggedright \href{https://stacks.math.columbia.edu/tag/001Q}{\texttt{001Q}} & \raggedright 表現可能 & \raggedright 安藤 10\tabularnewline
+\raggedright \hyperref[sheaves-definition-ringed-space]{ringed space} & \raggedright \href{https://stacks.math.columbia.edu/tag/0091}{\texttt{0091}} & \raggedright 環付き空間 & \raggedright PR 1\tabularnewline
+\raggedright \hyperref[sites-modules-definition-ringed-topos]{ringed topos} & \raggedright \href{https://stacks.math.columbia.edu/tag/01D3}{\texttt{01D3}} & \raggedright 環付きトポス & \raggedright ---\tabularnewline
+\raggedright \hyperref[categories-definition-setoid]{setoid} & \raggedright \href{https://stacks.math.columbia.edu/tag/02XZ}{\texttt{02XZ}} & \raggedright セトイド & \raggedright PF 2 ``setoid''\tabularnewline
+\raggedright \hyperref[sheaves-definition-sheaf]{sheaf} & \raggedright \href{https://stacks.math.columbia.edu/tag/006T}{\texttt{006T}} & \raggedright 層 & \raggedright 安藤 66\tabularnewline
+\raggedright \hyperref[sites-definition-associated-sheaf]{sheafification} & \raggedright \href{https://stacks.math.columbia.edu/tag/00WG}{\texttt{00WG}} & \raggedright 層化 & \raggedright 金城 17\tabularnewline
+\raggedright \hyperref[sites-definition-sieve]{sieve} & \raggedright \href{https://stacks.math.columbia.edu/tag/00YX}{\texttt{00YX}} & \raggedright ふるい & \raggedright SGA4$\frac12$ 2 「篩」\tabularnewline
+\raggedright \hyperref[etale-cohomology-definition-site]{site} & \raggedright \href{https://stacks.math.columbia.edu/tag/03NH}{\texttt{03NH}} & \raggedright サイト & \raggedright 三枝 7\tabularnewline
+\raggedright \hyperref[sheaves-definition-skyscraper-sheaf]{skyscraper sheaf} & \raggedright \href{https://stacks.math.columbia.edu/tag/009A}{\texttt{009A}} & \raggedright 摩天楼層 & \raggedright 小林 28\tabularnewline
+\raggedright \hyperref[topology-definition-generic-point]{sober} & \raggedright \href{https://stacks.math.columbia.edu/tag/004X}{\texttt{004X}} & \raggedright ソバー & \raggedright PS 8 ``sober''\tabularnewline
+\raggedright \hyperref[exercises-definition-closed]{specialization} & \raggedright \href{https://stacks.math.columbia.edu/tag/027H}{\texttt{027H}} & \raggedright 特殊化 & \raggedright 小林 26\tabularnewline
+\raggedright \hyperref[topology-definition-spectral-space]{spectral space} & \raggedright \href{https://stacks.math.columbia.edu/tag/08YG}{\texttt{08YG}} & \raggedright スペクトル空間 & \raggedright PS 1 ``spectral空間''\tabularnewline
+\raggedright \hyperref[stacks-definition-stack]{stack} & \raggedright \href{https://stacks.math.columbia.edu/tag/026F}{\texttt{026F}} & \raggedright スタック & \raggedright PF 1\tabularnewline
+\raggedright \hyperref[stacks-section-stackify]{stackification} & \raggedright \href{https://stacks.math.columbia.edu/tag/02ZM}{\texttt{02ZM}} & \raggedright スタック化 & \raggedright ---\tabularnewline
+\raggedright \hyperref[stacks-definition-stack-in-groupoids]{stack in groupoids} & \raggedright \href{https://stacks.math.columbia.edu/tag/02ZI}{\texttt{02ZI}} & \raggedright 亜群のスタック & \raggedright ---\tabularnewline
+\raggedright \hyperref[etale-cohomology-definition-stalk]{stalk} & \raggedright \href{https://stacks.math.columbia.edu/tag/040R}{\texttt{040R}} & \raggedright 茎 & \raggedright 三枝 14\tabularnewline
+\raggedright \hyperref[topology-definition-stratification]{stratification} & \raggedright \href{https://stacks.math.columbia.edu/tag/09Y1}{\texttt{09Y1}} & \raggedright 層別 & \raggedright 数学76 5 「分層」\tabularnewline
+\raggedright \hyperref[etale-cohomology-definition-structure-sheaf]{structure sheaf} & \raggedright \href{https://stacks.math.columbia.edu/tag/04HS}{\texttt{04HS}} & \raggedright 構造層 & \raggedright 数学76 2\tabularnewline
+\raggedright \hyperref[sites-definition-topos]{topos} & \raggedright \href{https://stacks.math.columbia.edu/tag/00XA}{\texttt{00XA}} & \raggedright トポス & \raggedright PA 1\tabularnewline
+\raggedright \hyperref[cohomology-definition-torsor]{torsor} & \raggedright \href{https://stacks.math.columbia.edu/tag/02FO}{\texttt{02FO}} & \raggedright トーサー & \raggedright 数学75 2 ``torsor''\tabularnewline
+\multicolumn{4}{@{}l}{\rule{0pt}{3.2ex}\textbf{可換代数}}\\*[3pt]
+\raggedright \hyperref[fields-definition-algebraic-closure]{algebraic closure} & \raggedright \href{https://stacks.math.columbia.edu/tag/09GS}{\texttt{09GS}} & \raggedright 代数閉包 & \raggedright 安藤 34\tabularnewline
+\raggedright \hyperref[modules-definition-annihilator-sheaf]{annihilator} & \raggedright \href{https://stacks.math.columbia.edu/tag/0H2H}{\texttt{0H2H}} & \raggedright 零化イデアル & \raggedright 安藤 43\tabularnewline
+\raggedright \hyperref[algebra-definition-artinian]{Artinian} & \raggedright \href{https://stacks.math.columbia.edu/tag/00J5}{\texttt{00J5}} & \raggedright Artin & \raggedright 安藤 5\tabularnewline
+\raggedright \hyperref[algebra-definition-associated]{associated prime} & \raggedright \href{https://stacks.math.columbia.edu/tag/00LA}{\texttt{00LA}} & \raggedright 随伴素イデアル & \raggedright 安藤 5 「素因子」\tabularnewline
+\raggedright \hyperref[algebra-definition-base-change]{base change} & \raggedright \href{https://stacks.math.columbia.edu/tag/05G4}{\texttt{05G4}} & \raggedright 基底変換 & \raggedright 安藤 346；三枝 3 「底変換」\tabularnewline
+\raggedright \hyperref[brauer-definition-brauer-group]{Brauer group} & \raggedright \href{https://stacks.math.columbia.edu/tag/074L}{\texttt{074L}} & \raggedright Brauer 群 & \raggedright 数学75 1\tabularnewline
+\raggedright \hyperref[algebra-definition-CM]{Cohen-Macaulay} & \raggedright \href{https://stacks.math.columbia.edu/tag/00N3}{\texttt{00N3}} & \raggedright Cohen--Macaulay & \raggedright 安藤 7\tabularnewline
+\raggedright \hyperref[dpa-definition-lci]{complete intersection} & \raggedright \href{https://stacks.math.columbia.edu/tag/09Q3}{\texttt{09Q3}} & \raggedright 完全交叉 & \raggedright 斎藤S 3；数学72 8 「完全交差」\tabularnewline
+\raggedright \hyperref[algebra-section-completion]{completion} & \raggedright \href{https://stacks.math.columbia.edu/tag/00M9}{\texttt{00M9}} & \raggedright 完備化 & \raggedright 安藤 6\tabularnewline
+\raggedright \hyperref[cotangent-definition-cotangent-complex-ring-map]{cotangent complex} & \raggedright \href{https://stacks.math.columbia.edu/tag/08PN}{\texttt{08PN}} & \raggedright 余接複体 & \raggedright ---\tabularnewline
+\raggedright \hyperref[algebra-definition-dedekind-domain]{Dedekind domain} & \raggedright \href{https://stacks.math.columbia.edu/tag/034W}{\texttt{034W}} & \raggedright Dedekind 整域 & \raggedright 安藤 6\tabularnewline
+\raggedright \hyperref[algebra-definition-depth]{depth} & \raggedright \href{https://stacks.math.columbia.edu/tag/00LI}{\texttt{00LI}} & \raggedright 深さ & \raggedright 安藤 7\tabularnewline
+\raggedright \hyperref[algebra-definition-derivation]{derivation} & \raggedright \href{https://stacks.math.columbia.edu/tag/00RN}{\texttt{00RN}} & \raggedright 導分 & \raggedright 小林 28\tabularnewline
+\raggedright \hyperref[algebra-definition-value-group]{discrete valuation ring} & \raggedright \href{https://stacks.math.columbia.edu/tag/00IE}{\texttt{00IE}} & \raggedright 離散付値環 & \raggedright 安藤 6\tabularnewline
+\raggedright \hyperref[dpa-definition-divided-powers]{divided power structure} & \raggedright \href{https://stacks.math.columbia.edu/tag/07GL}{\texttt{07GL}} & \raggedright 分割冪構造 & \raggedright ---\tabularnewline
+\raggedright \hyperref[fields-definition-domain]{domain} & \raggedright \href{https://stacks.math.columbia.edu/tag/09FE}{\texttt{09FE}} & \raggedright 整域 & \raggedright 安藤 2\tabularnewline
+\raggedright \hyperref[algebra-definition-embedded-primes]{embedded associated prime} & \raggedright \href{https://stacks.math.columbia.edu/tag/02M5}{\texttt{02M5}} & \raggedright 埋め込まれた随伴素イデアル & \raggedright 安藤 91 「非孤立素因子」\tabularnewline
+\raggedright \hyperref[more-algebra-definition-excellent]{excellent} & \raggedright \href{https://stacks.math.columbia.edu/tag/07QT}{\texttt{07QT}} & \raggedright 優秀 & \raggedright 安藤 2\tabularnewline
+\raggedright \hyperref[algebra-definition-flat]{faithfully flat} & \raggedright \href{https://stacks.math.columbia.edu/tag/00HB}{\texttt{00HB}} & \raggedright 忠実平坦 & \raggedright 安藤 55\tabularnewline
+\raggedright \hyperref[algebra-definition-locally-free]{finite locally free} & \raggedright \href{https://stacks.math.columbia.edu/tag/00NW}{\texttt{00NW}} & \raggedright 有限局所自由 & \raggedright SGA4$\frac12$ 5 「有限階数局所自由」\tabularnewline
+\raggedright \hyperref[algebra-definition-finite-type]{finite presentation} & \raggedright \href{https://stacks.math.columbia.edu/tag/00F3}{\texttt{00F3}} & \raggedright 有限表示 & \raggedright 安藤 64\tabularnewline
+\raggedright \hyperref[algebra-definition-finite-ring-map]{finite ring map} & \raggedright \href{https://stacks.math.columbia.edu/tag/0563}{\texttt{0563}} & \raggedright 有限環準同型 & \raggedright ---\tabularnewline
+\raggedright \hyperref[algebra-definition-finite-type]{finite type} & \raggedright \href{https://stacks.math.columbia.edu/tag/00F3}{\texttt{00F3}} & \raggedright 有限型 & \raggedright 安藤 40\tabularnewline
+\raggedright \hyperref[algebra-definition-flat]{flat} & \raggedright \href{https://stacks.math.columbia.edu/tag/00HB}{\texttt{00HB}} & \raggedright 平坦 & \raggedright 安藤 9\tabularnewline
+\raggedright \hyperref[fields-example-quotient-field]{fraction field} & \raggedright \href{https://stacks.math.columbia.edu/tag/09FJ}{\texttt{09FJ}} & \raggedright 分数体 & \raggedright 安藤 27 「分数体」、「商体」\tabularnewline
+\raggedright \hyperref[more-algebra-definition-simple-functors]{free module} & \raggedright \href{https://stacks.math.columbia.edu/tag/01D9}{\texttt{01D9}} & \raggedright 自由加群 & \raggedright 安藤 5\tabularnewline
+\raggedright \hyperref[fields-definition-galois]{Galois extension} & \raggedright \href{https://stacks.math.columbia.edu/tag/09I0}{\texttt{09I0}} & \raggedright Galois 拡大 & \raggedright 斎藤R 1\tabularnewline
+\raggedright \hyperref[algebra-definition-going-up-down]{going down} & \raggedright \href{https://stacks.math.columbia.edu/tag/00HV}{\texttt{00HV}} & \raggedright 下降（性） & \raggedright 安藤 6 「下降定理」\tabularnewline
+\raggedright \hyperref[algebra-definition-going-up-down]{going up} & \raggedright \href{https://stacks.math.columbia.edu/tag/00HV}{\texttt{00HV}} & \raggedright 上昇（性） & \raggedright 安藤 6 「上昇定理」\tabularnewline
+\raggedright \hyperref[duality-definition-gorenstein]{Gorenstein} & \raggedright \href{https://stacks.math.columbia.edu/tag/0AWW}{\texttt{0AWW}} & \raggedright Gorenstein & \raggedright 安藤 7\tabularnewline
+\raggedright \hyperref[more-algebra-definition-G-ring]{G-ring} & \raggedright \href{https://stacks.math.columbia.edu/tag/07GH}{\texttt{07GH}} & \raggedright G-環 & \raggedright ---\tabularnewline
+\raggedright \hyperref[algebra-definition-height]{height} & \raggedright \href{https://stacks.math.columbia.edu/tag/00KF}{\texttt{00KF}} & \raggedright 高さ & \raggedright 安藤 146\tabularnewline
+\raggedright \hyperref[algebra-definition-henselian]{henselian} & \raggedright \href{https://stacks.math.columbia.edu/tag/04GF}{\texttt{04GF}} & \raggedright Hensel 的（環）；Hensel（環） & \raggedright 安藤 257 ``Hensel''\tabularnewline
+\raggedright \hyperref[algebra-definition-henselization]{henselization} & \raggedright \href{https://stacks.math.columbia.edu/tag/04GQ}{\texttt{04GQ}} & \raggedright Hensel 化 & \raggedright 安藤 293\tabularnewline
+\raggedright \hyperref[more-algebra-section-injective-dimension]{injective module} & \raggedright \href{https://stacks.math.columbia.edu/tag/0A5R}{\texttt{0A5R}} & \raggedright 入射加群 & \raggedright 安藤 5\tabularnewline
+\raggedright \hyperref[algebra-definition-integral-closure]{integral closure} & \raggedright \href{https://stacks.math.columbia.edu/tag/00GP}{\texttt{00GP}} & \raggedright 整閉包 & \raggedright 安藤 2\tabularnewline
+\raggedright \hyperref[algebra-definition-integral-closure]{integrally closed} & \raggedright \href{https://stacks.math.columbia.edu/tag/00GP}{\texttt{00GP}} & \raggedright 整閉 & \raggedright 安藤 6 「整閉整域」\tabularnewline
+\raggedright \hyperref[algebra-definition-integral-ring-map]{integral ring map} & \raggedright \href{https://stacks.math.columbia.edu/tag/00GI}{\texttt{00GI}} & \raggedright 整（な環準同型） & \raggedright 安藤 6 「整拡大」\tabularnewline
+\raggedright \hyperref[properties-definition-jacobson]{Jacobson} & \raggedright \href{https://stacks.math.columbia.edu/tag/01P2}{\texttt{01P2}} & \raggedright Jacobson 環 & \raggedright 安藤 20 「Jacobson根基」\tabularnewline
+\raggedright \hyperref[algebra-definition-N]{Japanese} & \raggedright \href{https://stacks.math.columbia.edu/tag/032F}{\texttt{032F}} & \raggedright 日本環 & \raggedright ---\tabularnewline
+\raggedright \hyperref[modules-definition-koszul]{Koszul complex} & \raggedright \href{https://stacks.math.columbia.edu/tag/062K}{\texttt{062K}} & \raggedright Koszul 複体 & \raggedright 安藤 7\tabularnewline
+\raggedright \hyperref[algebra-definition-Krull]{Krull dimension} & \raggedright \href{https://stacks.math.columbia.edu/tag/00KE}{\texttt{00KE}} & \raggedright Krull 次元 & \raggedright 安藤 6\tabularnewline
+\raggedright \hyperref[algebra-definition-length]{length} & \raggedright \href{https://stacks.math.columbia.edu/tag/02LY}{\texttt{02LY}} & \raggedright 長さ & \raggedright 安藤 80\tabularnewline
+\raggedright \hyperref[algebra-definition-localization]{localization} & \raggedright \href{https://stacks.math.columbia.edu/tag/00CO}{\texttt{00CO}} & \raggedright 局所化 & \raggedright 安藤 2\tabularnewline
+\raggedright \hyperref[algebra-definition-local-ring]{local ring} & \raggedright \href{https://stacks.math.columbia.edu/tag/07BI}{\texttt{07BI}} & \raggedright 局所環 & \raggedright 安藤 2\tabularnewline
+\raggedright \hyperref[algebra-definition-ML-system]{Mittag-Leffler} & \raggedright \href{https://stacks.math.columbia.edu/tag/0595}{\texttt{0595}} & \raggedright Mittag-Leffler & \raggedright 安藤 9\tabularnewline
+\raggedright \hyperref[algebra-definition-differentials]{module of differentials} & \raggedright \href{https://stacks.math.columbia.edu/tag/07BK}{\texttt{07BK}} & \raggedright 微分加群 & \raggedright SGA4$\frac12$ 11\tabularnewline
+\raggedright \hyperref[algebra-definition-multiplicative-subset]{multiplicative subset} & \raggedright \href{https://stacks.math.columbia.edu/tag/00CN}{\texttt{00CN}} & \raggedright 乗法的部分集合 & \raggedright 安藤 57 「積閉集合」\tabularnewline
+\raggedright \hyperref[properties-definition-nagata]{Nagata} & \raggedright \href{https://stacks.math.columbia.edu/tag/033S}{\texttt{033S}} & \raggedright 永田環 & \raggedright ---\tabularnewline
+\raggedright \hyperref[algebra-definition-naive-cotangent-complex]{naive cotangent complex} & \raggedright \href{https://stacks.math.columbia.edu/tag/07BN}{\texttt{07BN}} & \raggedright 素朴な余接複体 & \raggedright ---\tabularnewline
+\raggedright \hyperref[algebra-section-Noetherian]{Noetherian} & \raggedright \href{https://stacks.math.columbia.edu/tag/00FM}{\texttt{00FM}} & \raggedright Noether & \raggedright 安藤 2\tabularnewline
+\raggedright \hyperref[algebra-definition-domain-normal]{normal domain} & \raggedright \href{https://stacks.math.columbia.edu/tag/0309}{\texttt{0309}} & \raggedright 正規整域 & \raggedright 安藤 6 「整閉整域」\tabularnewline
+\raggedright \hyperref[algebra-definition-perfect]{perfect field} & \raggedright \href{https://stacks.math.columbia.edu/tag/030Y}{\texttt{030Y}} & \raggedright 完全体 & \raggedright 安藤 37\tabularnewline
+\raggedright \hyperref[algebra-section-spectrum-ring]{prime ideal} & \raggedright \href{https://stacks.math.columbia.edu/tag/00DY}{\texttt{00DY}} & \raggedright 素イデアル & \raggedright 安藤 2\tabularnewline
+\raggedright \hyperref[algebra-definition-PID]{principal ideal domain} & \raggedright \href{https://stacks.math.columbia.edu/tag/034U}{\texttt{034U}} & \raggedright 単項イデアル整域（PID） & \raggedright 安藤 21\tabularnewline
+\raggedright \hyperref[algebra-definition-projective]{projective module} & \raggedright \href{https://stacks.math.columbia.edu/tag/05CE}{\texttt{05CE}} & \raggedright 射影加群 & \raggedright 安藤 5\tabularnewline
+\raggedright \hyperref[fields-definition-purely-inseparable]{purely inseparable} & \raggedright \href{https://stacks.math.columbia.edu/tag/09HE}{\texttt{09HE}} & \raggedright 純非分離的 & \raggedright 三枝 25 「純非分離」\tabularnewline
+\raggedright \hyperref[algebra-definition-quasi-regular-sequence]{quasi-regular sequence} & \raggedright \href{https://stacks.math.columbia.edu/tag/061P}{\texttt{061P}} & \raggedright 準正則列 & \raggedright 安藤 299\tabularnewline
+\raggedright \hyperref[more-algebra-definition-extension-discrete-valuation-rings]{ramification index} & \raggedright \href{https://stacks.math.columbia.edu/tag/09E4}{\texttt{09E4}} & \raggedright 分岐指数 & \raggedright 斎藤S 2\tabularnewline
+\raggedright \hyperref[algebra-definition-ring-normal]{reduced ring} & \raggedright \href{https://stacks.math.columbia.edu/tag/00GV}{\texttt{00GV}} & \raggedright 被約環 & \raggedright 安藤 19 「被約」\tabularnewline
+\raggedright \hyperref[algebra-definition-blow-up]{Rees algebra} & \raggedright \href{https://stacks.math.columbia.edu/tag/052Q}{\texttt{052Q}} & \raggedright Rees 代数 & \raggedright 中島 677\tabularnewline
+\raggedright \hyperref[algebra-definition-regular-local]{regular local ring} & \raggedright \href{https://stacks.math.columbia.edu/tag/00KU}{\texttt{00KU}} & \raggedright 正則局所環 & \raggedright 安藤 2\tabularnewline
+\raggedright \hyperref[algebra-definition-regular-sequence]{regular sequence} & \raggedright \href{https://stacks.math.columbia.edu/tag/00LF}{\texttt{00LF}} & \raggedright 正則列 & \raggedright 安藤 2\tabularnewline
+\raggedright \hyperref[algebra-definition-local-ring]{residue field} & \raggedright \href{https://stacks.math.columbia.edu/tag/07BI}{\texttt{07BI}} & \raggedright 剰余体 & \raggedright 安藤 67\tabularnewline
+\raggedright \hyperref[fields-definition-separable]{separable} & \raggedright \href{https://stacks.math.columbia.edu/tag/09H1}{\texttt{09H1}} & \raggedright 分離的 & \raggedright 安藤 35\tabularnewline
+\raggedright \hyperref[brauer-definition-skew-field]{skew field} & \raggedright \href{https://stacks.math.columbia.edu/tag/0740}{\texttt{0740}} & \raggedright 斜体 & \raggedright SGA4$\frac12$ 17\tabularnewline
+\raggedright \hyperref[algebra-definition-spectrum-ring]{spectrum} & \raggedright \href{https://stacks.math.columbia.edu/tag/00DZ}{\texttt{00DZ}} & \raggedright スペクトル & \raggedright 三枝 12 「スペクトラム」\tabularnewline
+\raggedright \hyperref[algebra-definition-Zariski-topology]{standard open} & \raggedright \href{https://stacks.math.columbia.edu/tag/00E1}{\texttt{00E1}} & \raggedright 標準開集合 & \raggedright PH 14 「基本開集合」\tabularnewline
+\raggedright \hyperref[algebra-definition-henselization]{strict henselization} & \raggedright \href{https://stacks.math.columbia.edu/tag/04GQ}{\texttt{04GQ}} & \raggedright 強 Hensel 化 & \raggedright 三枝 23 「強ヘンゼル化」\tabularnewline
+\raggedright \hyperref[algebra-definition-support-module]{support} & \raggedright \href{https://stacks.math.columbia.edu/tag/00L1}{\texttt{00L1}} & \raggedright 台 & \raggedright 安藤 68\tabularnewline
+\raggedright \hyperref[algebra-definition-regular-local]{system of parameters} & \raggedright \href{https://stacks.math.columbia.edu/tag/00KU}{\texttt{00KU}} & \raggedright パラメータ系 & \raggedright 小林 27 「パラメータ系」、「巴系」\tabularnewline
+\raggedright \hyperref[divisors-definition-torsion]{torsion free} & \raggedright \href{https://stacks.math.columbia.edu/tag/0AVR}{\texttt{0AVR}} & \raggedright 捩れなし；捩れをもたない & \raggedright 加塩 8 「ねじれ」\tabularnewline
+\raggedright \hyperref[fields-definition-transcendence-degree]{transcendence degree} & \raggedright \href{https://stacks.math.columbia.edu/tag/030G}{\texttt{030G}} & \raggedright 超越次数 & \raggedright 安藤 6\tabularnewline
+\raggedright \hyperref[algebra-definition-uniformizer]{uniformizer} & \raggedright \href{https://stacks.math.columbia.edu/tag/09DZ}{\texttt{09DZ}} & \raggedright 一意化元 & \raggedright 斎藤R 2 「素元」\tabularnewline
+\raggedright \hyperref[algebra-definition-UFD]{unique factorization domain} & \raggedright \href{https://stacks.math.columbia.edu/tag/034S}{\texttt{034S}} & \raggedright 一意分解整域（UFD） & \raggedright 安藤 24\tabularnewline
+\raggedright \hyperref[algebra-definition-universally-catenary]{universally catenary} & \raggedright \href{https://stacks.math.columbia.edu/tag/00NL}{\texttt{00NL}} & \raggedright 普遍鎖状 & \raggedright 安藤 112 「強鎖状」\tabularnewline
+\raggedright \hyperref[algebra-definition-valuation-ring]{valuation ring} & \raggedright \href{https://stacks.math.columbia.edu/tag/00I9}{\texttt{00I9}} & \raggedright 付値環 & \raggedright 安藤 6\tabularnewline
+\raggedright \hyperref[algebra-definition-weakly-associated]{weakly associated prime} & \raggedright \href{https://stacks.math.columbia.edu/tag/0547}{\texttt{0547}} & \raggedright 弱随伴素イデアル & \raggedright ---\tabularnewline
+\raggedright \hyperref[more-algebra-definition-weakly-etale]{weakly \'etale} & \raggedright \href{https://stacks.math.columbia.edu/tag/092B}{\texttt{092B}} & \raggedright 弱エタール & \raggedright ---\tabularnewline
+\multicolumn{4}{@{}l}{\rule{0pt}{3.2ex}\textbf{ホモロジー代数}}\\*[3pt]
+\raggedright \hyperref[homology-definition-abelian-category]{abelian category} & \raggedright \href{https://stacks.math.columbia.edu/tag/0109}{\texttt{0109}} & \raggedright アーベル圏 & \raggedright PA 1\tabularnewline
+\raggedright \hyperref[homology-definition-quasi-isomorphism]{acyclic} & \raggedright \href{https://stacks.math.columbia.edu/tag/010Z}{\texttt{010Z}} & \raggedright 非輪状 & \raggedright 安藤 166\tabularnewline
+\raggedright \hyperref[derived-definition-generators]{classical generator} & \raggedright \href{https://stacks.math.columbia.edu/tag/09SJ}{\texttt{09SJ}} & \raggedright 古典的生成対象 & \raggedright ---\tabularnewline
+\raggedright \hyperref[homology-definition-kernel]{cokernel} & \raggedright \href{https://stacks.math.columbia.edu/tag/0106}{\texttt{0106}} & \raggedright 余核 & \raggedright 安藤 10\tabularnewline
+\raggedright \hyperref[derived-definition-compact-object]{compact object} & \raggedright \href{https://stacks.math.columbia.edu/tag/07LS}{\texttt{07LS}} & \raggedright コンパクト対象 & \raggedright PB 2\tabularnewline
+\raggedright \hyperref[homology-section-complexes]{complex} & \raggedright \href{https://stacks.math.columbia.edu/tag/010V}{\texttt{010V}} & \raggedright 複体 & \raggedright 安藤 7\tabularnewline
+\raggedright \hyperref[derived-definition-cone]{cone} & \raggedright \href{https://stacks.math.columbia.edu/tag/014E}{\texttt{014E}} & \raggedright 錐 & \raggedright 小林 25 「写像錐」\tabularnewline
+\raggedright \hyperref[simplicial-section-coskeleton]{coskeleton} & \raggedright \href{https://stacks.math.columbia.edu/tag/0AMA}{\texttt{0AMA}} & \raggedright 余骨格 & \raggedright ---\tabularnewline
+\raggedright \hyperref[derived-definition-unbounded-derived-category]{derived category} & \raggedright \href{https://stacks.math.columbia.edu/tag/05RU}{\texttt{05RU}} & \raggedright 導来圏 & \raggedright 三枝 14\tabularnewline
+\raggedright \hyperref[derived-definition-derived-functor]{derived functor} & \raggedright \href{https://stacks.math.columbia.edu/tag/0157}{\texttt{0157}} & \raggedright 導来関手 & \raggedright 安藤 7\tabularnewline
+\raggedright \hyperref[cohomology-definition-derived-tor]{derived tensor product} & \raggedright \href{https://stacks.math.columbia.edu/tag/06YH}{\texttt{06YH}} & \raggedright 導来テンソル積 & \raggedright ---\tabularnewline
+\raggedright \hyperref[dga-definition-dga]{differential graded algebra} & \raggedright \href{https://stacks.math.columbia.edu/tag/061V}{\texttt{061V}} & \raggedright 微分次数付き代数 & \raggedright 金城 19\tabularnewline
+\raggedright \hyperref[dga-definition-dgm]{differential graded module} & \raggedright \href{https://stacks.math.columbia.edu/tag/09JI}{\texttt{09JI}} & \raggedright 微分次数付き加群 & \raggedright ---\tabularnewline
+\raggedright \hyperref[dga-definition-distinguished-triangle]{distinguished triangle} & \raggedright \href{https://stacks.math.columbia.edu/tag/09K8}{\texttt{09K8}} & \raggedright 完全三角形 & \raggedright PB 1 「完全三角」\tabularnewline
+\raggedright \hyperref[homology-definition-double-complex]{double complex} & \raggedright \href{https://stacks.math.columbia.edu/tag/012Y}{\texttt{012Y}} & \raggedright 二重複体 & \raggedright 安藤 7\tabularnewline
+\raggedright \hyperref[duality-definition-dualizing-scheme]{dualizing complex} & \raggedright \href{https://stacks.math.columbia.edu/tag/0A87}{\texttt{0A87}} & \raggedright 双対化複体 & \raggedright 安藤 285 「双対複体」\tabularnewline
+\raggedright \hyperref[homology-definition-enough-injectives]{enough injectives} & \raggedright \href{https://stacks.math.columbia.edu/tag/0138}{\texttt{0138}} & \raggedright 十分な入射対象をもつ & \raggedright 安藤 171 「入射対象」\tabularnewline
+\raggedright \hyperref[homology-definition-exact-couple]{exact couple} & \raggedright \href{https://stacks.math.columbia.edu/tag/011Q}{\texttt{011Q}} & \raggedright 完全対 & \raggedright 安藤 384\tabularnewline
+\raggedright \hyperref[homology-definition-filtered]{filtration} & \raggedright \href{https://stacks.math.columbia.edu/tag/0121}{\texttt{0121}} & \raggedright フィルトレーション & \raggedright 三枝 40\tabularnewline
+\raggedright \hyperref[cohomology-definition-tor-amplitude]{finite tor dimension} & \raggedright \href{https://stacks.math.columbia.edu/tag/08CG}{\texttt{08CG}} & \raggedright 有限 Tor 次元 & \raggedright ---\tabularnewline
+\raggedright \hyperref[derived-definition-derived-colimit]{homotopy colimit} & \raggedright \href{https://stacks.math.columbia.edu/tag/090Z}{\texttt{090Z}} & \raggedright ホモトピー余極限 & \raggedright PB 3\tabularnewline
+\raggedright \hyperref[homology-definition-homotopy-equivalent]{homotopy equivalence} & \raggedright \href{https://stacks.math.columbia.edu/tag/010X}{\texttt{010X}} & \raggedright ホモトピー同値 & \raggedright 安藤 167\tabularnewline
+\raggedright \hyperref[dualizing-definition-injective-hull]{injective hull} & \raggedright \href{https://stacks.math.columbia.edu/tag/08Y2}{\texttt{08Y2}} & \raggedright 入射包絡 & \raggedright 安藤 7\tabularnewline
+\raggedright \hyperref[derived-definition-injective-resolution]{injective resolution} & \raggedright \href{https://stacks.math.columbia.edu/tag/013I}{\texttt{013I}} & \raggedright 入射分解 & \raggedright 安藤 7\tabularnewline
+\raggedright \hyperref[homology-definition-kernel]{kernel} & \raggedright \href{https://stacks.math.columbia.edu/tag/0106}{\texttt{0106}} & \raggedright 核 & \raggedright 安藤 10\tabularnewline
+\raggedright \hyperref[cohomology-definition-K-flat]{K-flat} & \raggedright \href{https://stacks.math.columbia.edu/tag/06Y9}{\texttt{06Y9}} & \raggedright K-平坦 & \raggedright ---\tabularnewline
+\raggedright \hyperref[derived-definition-K-injective]{K-injective} & \raggedright \href{https://stacks.math.columbia.edu/tag/070H}{\texttt{070H}} & \raggedright K-入射的 & \raggedright ---\tabularnewline
+\raggedright \hyperref[local-cohomology-section-introduction]{local cohomology} & \raggedright \href{https://stacks.math.columbia.edu/tag/0DWP}{\texttt{0DWP}} & \raggedright 局所コホモロジー & \raggedright 安藤 8\tabularnewline
+\raggedright \hyperref[cohomology-definition-perfect]{perfect complex} & \raggedright \href{https://stacks.math.columbia.edu/tag/08CM}{\texttt{08CM}} & \raggedright 完全複体；完全対象 & \raggedright ---\tabularnewline
+\raggedright \hyperref[cohomology-definition-pseudo-coherent]{pseudo-coherent} & \raggedright \href{https://stacks.math.columbia.edu/tag/08CB}{\texttt{08CB}} & \raggedright 擬連接 & \raggedright ---\tabularnewline
+\raggedright \hyperref[homology-definition-quasi-isomorphism]{quasi-isomorphism} & \raggedright \href{https://stacks.math.columbia.edu/tag/010Z}{\texttt{010Z}} & \raggedright 擬同型 & \raggedright 安藤 177\tabularnewline
+\raggedright \hyperref[homology-definition-serre-subcategory]{Serre subcategory} & \raggedright \href{https://stacks.math.columbia.edu/tag/02MO}{\texttt{02MO}} & \raggedright Serre 部分圏 & \raggedright ---\tabularnewline
+\raggedright \hyperref[homology-definition-graded-shift]{shift} & \raggedright \href{https://stacks.math.columbia.edu/tag/09MG}{\texttt{09MG}} & \raggedright シフト & \raggedright PB 1\tabularnewline
+\raggedright \hyperref[homology-definition-exact]{short exact sequence} & \raggedright \href{https://stacks.math.columbia.edu/tag/010E}{\texttt{010E}} & \raggedright 短完全列 & \raggedright 安藤 47\tabularnewline
+\raggedright \hyperref[simplicial-definition-simplicial-object]{simplicial object} & \raggedright \href{https://stacks.math.columbia.edu/tag/016A}{\texttt{016A}} & \raggedright 単体的対象 & \raggedright PM 3 「単体的集合」\tabularnewline
+\raggedright \hyperref[homology-lemma-snake]{snake lemma} & \raggedright \href{https://stacks.math.columbia.edu/tag/010H}{\texttt{010H}} & \raggedright 蛇の補題 & \raggedright 安藤 162\tabularnewline
+\raggedright \hyperref[homology-definition-spectral-sequence]{spectral sequence} & \raggedright \href{https://stacks.math.columbia.edu/tag/011N}{\texttt{011N}} & \raggedright スペクトル系列 & \raggedright 安藤 10\tabularnewline
+\raggedright \hyperref[homology-definition-ses-split]{split} & \raggedright \href{https://stacks.math.columbia.edu/tag/010F}{\texttt{010F}} & \raggedright 分裂（する） & \raggedright 安藤 165 「分裂完全列」\tabularnewline
+\raggedright \hyperref[cohomology-definition-tor-amplitude]{tor amplitude} & \raggedright \href{https://stacks.math.columbia.edu/tag/08CG}{\texttt{08CG}} & \raggedright Tor 振幅 & \raggedright ---\tabularnewline
+\raggedright \hyperref[homology-definition-associated-simple-complex]{total complex} & \raggedright \href{https://stacks.math.columbia.edu/tag/012Z}{\texttt{012Z}} & \raggedright 全複体 & \raggedright 安藤 191\tabularnewline
+\raggedright \hyperref[derived-definition-triangulated-category]{triangulated category} & \raggedright \href{https://stacks.math.columbia.edu/tag/0145}{\texttt{0145}} & \raggedright 三角圏 & \raggedright PB 1\tabularnewline
+\raggedright \hyperref[homology-section-truncations]{truncation} & \raggedright \href{https://stacks.math.columbia.edu/tag/0118}{\texttt{0118}} & \raggedright 切断 & \raggedright ---\tabularnewline
+\multicolumn{4}{@{}l}{\rule{0pt}{3.2ex}\textbf{スキーム}}\\*[3pt]
+\raggedright \hyperref[groupoids-definition-abelian-variety]{abelian variety} & \raggedright \href{https://stacks.math.columbia.edu/tag/03RO}{\texttt{03RO}} & \raggedright アーベル多様体 & \raggedright 斎藤G 3\tabularnewline
+\raggedright \hyperref[morphisms-definition-affine]{affine morphism} & \raggedright \href{https://stacks.math.columbia.edu/tag/01S6}{\texttt{01S6}} & \raggedright アフィン射 & \raggedright 三枝 22\tabularnewline
+\raggedright \hyperref[schemes-definition-affine-scheme]{affine scheme} & \raggedright \href{https://stacks.math.columbia.edu/tag/01HW}{\texttt{01HW}} & \raggedright アフィンスキーム & \raggedright PF 7\tabularnewline
+\raggedright \hyperref[properties-definition-ample]{ample} & \raggedright \href{https://stacks.math.columbia.edu/tag/01PS}{\texttt{01PS}} & \raggedright 豊富 & \raggedright 数学72 2\tabularnewline
+\raggedright \hyperref[topologies-definition-big-small-Zariski]{big site} & \raggedright \href{https://stacks.math.columbia.edu/tag/020T}{\texttt{020T}} & \raggedright 大サイト & \raggedright ---\tabularnewline
+\raggedright \hyperref[morphisms-definition-birational]{birational} & \raggedright \href{https://stacks.math.columbia.edu/tag/01RO}{\texttt{01RO}} & \raggedright 双有理 & \raggedright 数学72 4\tabularnewline
+\raggedright \hyperref[divisors-definition-blow-up]{blowing up} & \raggedright \href{https://stacks.math.columbia.edu/tag/01OG}{\texttt{01OG}} & \raggedright ブローアップ & \raggedright 三枝 53\tabularnewline
+\raggedright \hyperref[chow-definition-rational-equivalence]{Chow group} & \raggedright \href{https://stacks.math.columbia.edu/tag/02RW}{\texttt{02RW}} & \raggedright Chow 群 & \raggedright 三枝 28\tabularnewline
+\raggedright \hyperref[formal-spaces-definition-closed-immersion]{closed immersion} & \raggedright \href{https://stacks.math.columbia.edu/tag/0ANP}{\texttt{0ANP}} & \raggedright 閉埋め込み & \raggedright 三枝 15\tabularnewline
+\raggedright \hyperref[schemes-definition-immersion]{closed subscheme} & \raggedright \href{https://stacks.math.columbia.edu/tag/01IO}{\texttt{01IO}} & \raggedright 閉部分スキーム & \raggedright 三枝 28\tabularnewline
+\raggedright \hyperref[modules-definition-coherent]{coherent sheaf} & \raggedright \href{https://stacks.math.columbia.edu/tag/01BV}{\texttt{01BV}} & \raggedright 連接層 & \raggedright 小林 5\tabularnewline
+\raggedright \hyperref[morphisms-definition-conormal-sheaf]{conormal sheaf} & \raggedright \href{https://stacks.math.columbia.edu/tag/01R2}{\texttt{01R2}} & \raggedright 余法層 & \raggedright ---\tabularnewline
+\raggedright \hyperref[varieties-definition-curve]{curve} & \raggedright \href{https://stacks.math.columbia.edu/tag/0A23}{\texttt{0A23}} & \raggedright 曲線 & \raggedright 三枝 1\tabularnewline
+\raggedright \hyperref[chow-definition-cycles]{cycle} & \raggedright \href{https://stacks.math.columbia.edu/tag/02QR}{\texttt{02QR}} & \raggedright サイクル & \raggedright 三枝 28\tabularnewline
+\raggedright \hyperref[discriminant-definition-different]{different} & \raggedright \href{https://stacks.math.columbia.edu/tag/0BW4}{\texttt{0BW4}} & \raggedright 差イデアル & \raggedright ---\tabularnewline
+\raggedright \hyperref[morphisms-definition-dominant]{dominant} & \raggedright \href{https://stacks.math.columbia.edu/tag/01RJ}{\texttt{01RJ}} & \raggedright 支配的 & \raggedright 数学74 3\tabularnewline
+\raggedright \hyperref[divisors-definition-effective-Cartier-divisor]{effective Cartier divisor} & \raggedright \href{https://stacks.math.columbia.edu/tag/01WR}{\texttt{01WR}} & \raggedright 有効 Cartier 因子 & \raggedright 斎藤RP 7 「Cartier因子」\tabularnewline
+\raggedright \hyperref[groupoids-definition-equivalence-relation]{equivalence relation} & \raggedright \href{https://stacks.math.columbia.edu/tag/022P}{\texttt{022P}} & \raggedright 同値関係 & \raggedright 安藤 14\tabularnewline
+\raggedright \hyperref[algebra-definition-etale]{\'etale} & \raggedright \href{https://stacks.math.columbia.edu/tag/00U1}{\texttt{00U1}} & \raggedright エタール & \raggedright SGA4$\frac12$ 1\tabularnewline
+\raggedright \hyperref[etale-cohomology-definition-geometric-point]{\'etale neighbourhood} & \raggedright \href{https://stacks.math.columbia.edu/tag/03PO}{\texttt{03PO}} & \raggedright エタール近傍 & \raggedright SGA4$\frac12$ 14\tabularnewline
+\raggedright \hyperref[divisors-definition-blow-up]{exceptional divisor} & \raggedright \href{https://stacks.math.columbia.edu/tag/01OG}{\texttt{01OG}} & \raggedright 例外因子 & \raggedright 数学74 9\tabularnewline
+\raggedright \hyperref[schemes-definition-fibre]{fibre} & \raggedright \href{https://stacks.math.columbia.edu/tag/01K0}{\texttt{01K0}} & \raggedright ファイバー & \raggedright SGA4$\frac12$ 3\tabularnewline
+\raggedright \hyperref[chow-definition-first-chern-class]{first Chern class} & \raggedright \href{https://stacks.math.columbia.edu/tag/0FDW}{\texttt{0FDW}} & \raggedright 第一 Chern 類 & \raggedright 斎藤RP 1 「Chern類」\tabularnewline
+\raggedright \hyperref[flat-definition-flattening-stratification]{flattening stratification} & \raggedright \href{https://stacks.math.columbia.edu/tag/05P7}{\texttt{05P7}} & \raggedright 平坦化層別 & \raggedright ---\tabularnewline
+\raggedright \hyperref[more-morphisms-definition-formally-smooth]{formally smooth} & \raggedright \href{https://stacks.math.columbia.edu/tag/02H0}{\texttt{02H0}} & \raggedright 形式的に滑らか & \raggedright ---\tabularnewline
+\raggedright \hyperref[topologies-definition-fppf-covering]{fppf covering} & \raggedright \href{https://stacks.math.columbia.edu/tag/021M}{\texttt{021M}} & \raggedright fppf 被覆 & \raggedright PF 6 ``fppf''\tabularnewline
+\raggedright \hyperref[etale-cohomology-definition-fpqc-covering]{fpqc covering} & \raggedright \href{https://stacks.math.columbia.edu/tag/03NW}{\texttt{03NW}} & \raggedright fpqc 被覆 & \raggedright PF 8\tabularnewline
+\raggedright \hyperref[morphisms-definition-function-field]{function field} & \raggedright \href{https://stacks.math.columbia.edu/tag/01RW}{\texttt{01RW}} & \raggedright 関数体 & \raggedright SGA4$\frac12$ 15\tabularnewline
+\raggedright \hyperref[curves-definition-genus]{genus} & \raggedright \href{https://stacks.math.columbia.edu/tag/0BY7}{\texttt{0BY7}} & \raggedright 種数 & \raggedright 三枝 17\tabularnewline
+\raggedright \hyperref[spaces-over-fields-definition-geometrically-irreducible]{geometrically irreducible} & \raggedright \href{https://stacks.math.columbia.edu/tag/0DMU}{\texttt{0DMU}} & \raggedright 幾何学的既約 & \raggedright SGA4$\frac12$ 23\tabularnewline
+\raggedright \hyperref[groupoids-quotients-definition-geometric]{geometric quotient} & \raggedright \href{https://stacks.math.columbia.edu/tag/04AE}{\texttt{04AE}} & \raggedright 幾何学的商 & \raggedright ---\tabularnewline
+\raggedright \hyperref[groupoids-definition-groupoid]{groupoid scheme} & \raggedright \href{https://stacks.math.columbia.edu/tag/0231}{\texttt{0231}} & \raggedright 亜群スキーム & \raggedright ---\tabularnewline
+\raggedright \hyperref[groupoids-definition-group-scheme]{group scheme} & \raggedright \href{https://stacks.math.columbia.edu/tag/022S}{\texttt{022S}} & \raggedright 群スキーム & \raggedright 三枝 12\tabularnewline
+\raggedright \hyperref[algebra-definition-hilbert-polynomial]{Hilbert polynomial} & \raggedright \href{https://stacks.math.columbia.edu/tag/09CA}{\texttt{09CA}} & \raggedright Hilbert 多項式 & \raggedright 安藤 142\tabularnewline
+\raggedright \hyperref[schemes-definition-immersion]{immersion} & \raggedright \href{https://stacks.math.columbia.edu/tag/01IO}{\texttt{01IO}} & \raggedright 埋め込み & \raggedright 三枝 8 「開埋め込み」\tabularnewline
+\raggedright \hyperref[more-morphisms-section-thickenings]{infinitesimal} & \raggedright \href{https://stacks.math.columbia.edu/tag/04EW}{\texttt{04EW}} & \raggedright 無限小 & \raggedright 李 3\tabularnewline
+\raggedright \hyperref[properties-definition-integral]{integral scheme} & \raggedright \href{https://stacks.math.columbia.edu/tag/01OK}{\texttt{01OK}} & \raggedright 整スキーム & \raggedright 三枝 29\tabularnewline
+\raggedright \hyperref[spaces-over-fields-definition-intersection-number]{intersection number} & \raggedright \href{https://stacks.math.columbia.edu/tag/0EDF}{\texttt{0EDF}} & \raggedright 交点数 & \raggedright 数学72 4\tabularnewline
+\raggedright \hyperref[intersection-definition-proper-intersection]{intersect properly} & \raggedright \href{https://stacks.math.columbia.edu/tag/0AZQ}{\texttt{0AZQ}} & \raggedright 固有に交わる & \raggedright ---\tabularnewline
+\raggedright \hyperref[modules-definition-invertible]{invertible sheaf} & \raggedright \href{https://stacks.math.columbia.edu/tag/01CS}{\texttt{01CS}} & \raggedright 可逆層 & \raggedright SGA4$\frac12$ 12\tabularnewline
+\raggedright \hyperref[dpa-definition-lci]{local complete intersection} & \raggedright \href{https://stacks.math.columbia.edu/tag/09Q3}{\texttt{09Q3}} & \raggedright 局所完全交叉 & \raggedright 斎藤S 3 「完全交叉」\tabularnewline
+\raggedright \hyperref[models-definition-minimal-model]{minimal model} & \raggedright \href{https://stacks.math.columbia.edu/tag/0C2V}{\texttt{0C2V}} & \raggedright 極小モデル & \raggedright 数学72 4\tabularnewline
+\raggedright \hyperref[curves-definition-multicross]{node} & \raggedright \href{https://stacks.math.columbia.edu/tag/0C1W}{\texttt{0C1W}} & \raggedright 節点 & \raggedright 小林 24 「結節点」\tabularnewline
+\raggedright \hyperref[divisors-definition-normal-cone]{normal bundle} & \raggedright \href{https://stacks.math.columbia.edu/tag/0636}{\texttt{0636}} & \raggedright 法束 & \raggedright 金城 14\tabularnewline
+\raggedright \hyperref[divisors-definition-normal-cone]{normal cone} & \raggedright \href{https://stacks.math.columbia.edu/tag/0636}{\texttt{0636}} & \raggedright 法錐 & \raggedright ---\tabularnewline
+\raggedright \hyperref[etale-definition-normal-crossings]{normal crossings divisor} & \raggedright \href{https://stacks.math.columbia.edu/tag/0BSF}{\texttt{0BSF}} & \raggedright 正規交差因子 & \raggedright 数学74 9\tabularnewline
+\raggedright \hyperref[morphisms-definition-normalization]{normalization} & \raggedright \href{https://stacks.math.columbia.edu/tag/035N}{\texttt{035N}} & \raggedright 正規化 & \raggedright 安藤 6\tabularnewline
+\raggedright \hyperref[schemes-definition-immersion-locally-ringed-spaces]{open immersion} & \raggedright \href{https://stacks.math.columbia.edu/tag/01HE}{\texttt{01HE}} & \raggedright 開埋め込み & \raggedright 三枝 8\tabularnewline
+\raggedright \hyperref[schemes-definition-immersion]{open subscheme} & \raggedright \href{https://stacks.math.columbia.edu/tag/01IO}{\texttt{01IO}} & \raggedright 開部分スキーム & \raggedright 数学74 9\tabularnewline
+\raggedright \hyperref[modules-definition-pic]{Picard group} & \raggedright \href{https://stacks.math.columbia.edu/tag/01CX}{\texttt{01CX}} & \raggedright Picard 群 & \raggedright 三枝 15\tabularnewline
+\raggedright \hyperref[groupoids-definition-principal-homogeneous-space]{principal homogeneous space} & \raggedright \href{https://stacks.math.columbia.edu/tag/049A}{\texttt{049A}} & \raggedright 主等質空間 & \raggedright ---\tabularnewline
+\raggedright \hyperref[constructions-definition-projective-space]{projective space} & \raggedright \href{https://stacks.math.columbia.edu/tag/01NF}{\texttt{01NF}} & \raggedright 射影空間 & \raggedright 小林 3\tabularnewline
+\raggedright \hyperref[formal-spaces-definition-proper]{proper} & \raggedright \href{https://stacks.math.columbia.edu/tag/0AM6}{\texttt{0AM6}} & \raggedright 固有 & \raggedright 三枝 15\tabularnewline
+\raggedright \hyperref[crystalline-definition-modules]{quasi-coherent} & \raggedright \href{https://stacks.math.columbia.edu/tag/07IS}{\texttt{07IS}} & \raggedright 準連接 & \raggedright SGA4$\frac12$ 6\tabularnewline
+\raggedright \hyperref[algebra-definition-quasi-finite]{quasi-finite} & \raggedright \href{https://stacks.math.columbia.edu/tag/00PL}{\texttt{00PL}} & \raggedright 準有限 & \raggedright ---\tabularnewline
+\raggedright \hyperref[morphisms-definition-quasi-projective]{quasi-projective} & \raggedright \href{https://stacks.math.columbia.edu/tag/01VW}{\texttt{01VW}} & \raggedright 準射影的 & \raggedright 数学75 2 「準射影」\tabularnewline
+\raggedright \hyperref[formal-spaces-definition-separated]{quasi-separated} & \raggedright \href{https://stacks.math.columbia.edu/tag/0AJ7}{\texttt{0AJ7}} & \raggedright 準分離的 & \raggedright 三枝 22\tabularnewline
+\raggedright \hyperref[chow-definition-rational-equivalence]{rationally equivalent} & \raggedright \href{https://stacks.math.columbia.edu/tag/02RW}{\texttt{02RW}} & \raggedright 有理同値 & \raggedright 三枝 28\tabularnewline
+\raggedright \hyperref[morphisms-definition-rational-map]{rational map} & \raggedright \href{https://stacks.math.columbia.edu/tag/01RS}{\texttt{01RS}} & \raggedright 有理写像 & \raggedright 小林 5\tabularnewline
+\raggedright \hyperref[divisors-definition-regular-immersion]{regular immersion} & \raggedright \href{https://stacks.math.columbia.edu/tag/063J}{\texttt{063J}} & \raggedright 正則埋め込み & \raggedright 三枝 28\tabularnewline
+\raggedright \hyperref[stacks-geometry-definition-relative-dimension-for-stacks]{relative dimension} & \raggedright \href{https://stacks.math.columbia.edu/tag/0DRL}{\texttt{0DRL}} & \raggedright 相対次元 & \raggedright 斎藤W 5\tabularnewline
+\raggedright \hyperref[duality-definition-relative-dualizing-complex]{relative dualizing complex} & \raggedright \href{https://stacks.math.columbia.edu/tag/0E2T}{\texttt{0E2T}} & \raggedright 相対双対化複体 & \raggedright ---\tabularnewline
+\raggedright \hyperref[resolve-definition-resolution]{resolution of singularities} & \raggedright \href{https://stacks.math.columbia.edu/tag/0BGK}{\texttt{0BGK}} & \raggedright 特異点解消 & \raggedright 斎藤53 10\tabularnewline
+\raggedright \hyperref[schemes-definition-scheme]{scheme} & \raggedright \href{https://stacks.math.columbia.edu/tag/01IJ}{\texttt{01IJ}} & \raggedright スキーム & \raggedright SGA4$\frac12$ 1\tabularnewline
+\raggedright \hyperref[morphisms-definition-scheme-theoretic-image]{scheme theoretic image} & \raggedright \href{https://stacks.math.columbia.edu/tag/01R7}{\texttt{01R7}} & \raggedright スキーム論的像 & \raggedright ---\tabularnewline
+\raggedright \hyperref[models-definition-semistable]{semistable reduction} & \raggedright \href{https://stacks.math.columbia.edu/tag/0CDH}{\texttt{0CDH}} & \raggedright 半安定還元 & \raggedright 三枝 1\tabularnewline
+\raggedright \hyperref[schemes-definition-separated]{separated} & \raggedright \href{https://stacks.math.columbia.edu/tag/01KK}{\texttt{01KK}} & \raggedright 分離的 & \raggedright SGA4$\frac12$ 1\tabularnewline
+\raggedright \hyperref[algebra-definition-smooth]{smooth} & \raggedright \href{https://stacks.math.columbia.edu/tag/00T2}{\texttt{00T2}} & \raggedright 滑らか & \raggedright 三枝 15\tabularnewline
+\raggedright \hyperref[more-morphisms-section-stein-factorization]{Stein factorization} & \raggedright \href{https://stacks.math.columbia.edu/tag/03GX}{\texttt{03GX}} & \raggedright Stein 分解 & \raggedright ---\tabularnewline
+\raggedright \hyperref[divisors-definition-strict-transform]{strict transform} & \raggedright \href{https://stacks.math.columbia.edu/tag/080D}{\texttt{080D}} & \raggedright 狭義変換 & \raggedright 数学74 9\tabularnewline
+\raggedright \hyperref[algebra-definition-lci]{syntomic} & \raggedright \href{https://stacks.math.columbia.edu/tag/00SL}{\texttt{00SL}} & \raggedright syntomic & \raggedright ---\tabularnewline
+\raggedright \hyperref[more-morphisms-definition-thickening]{thickening} & \raggedright \href{https://stacks.math.columbia.edu/tag/04EX}{\texttt{04EX}} & \raggedright 肥厚化 & \raggedright ---\tabularnewline
+\raggedright \hyperref[duality-section-trace]{trace map} & \raggedright \href{https://stacks.math.columbia.edu/tag/0AWG}{\texttt{0AWG}} & \raggedright トレース写像 & \raggedright 三枝 27 「トレース射」\tabularnewline
+\raggedright \hyperref[morphisms-definition-universal-homeomorphism]{universal homeomorphism} & \raggedright \href{https://stacks.math.columbia.edu/tag/04DD}{\texttt{04DD}} & \raggedright 普遍同相射 & \raggedright ---\tabularnewline
+\raggedright \hyperref[schemes-definition-universally-closed]{universally closed} & \raggedright \href{https://stacks.math.columbia.edu/tag/01KB}{\texttt{01KB}} & \raggedright 普遍閉 & \raggedright 小林 27 「普遍的閉」\tabularnewline
+\raggedright \hyperref[morphisms-definition-universally-injective]{universally injective} & \raggedright \href{https://stacks.math.columbia.edu/tag/01S3}{\texttt{01S3}} & \raggedright 普遍単射 & \raggedright ---\tabularnewline
+\raggedright \hyperref[algebra-definition-unramified]{unramified} & \raggedright \href{https://stacks.math.columbia.edu/tag/00UT}{\texttt{00UT}} & \raggedright 不分岐 & \raggedright 三枝 5\tabularnewline
+\raggedright \hyperref[schemes-section-valuative-criterion-universal-closedness]{valuative criterion} & \raggedright \href{https://stacks.math.columbia.edu/tag/01KA}{\texttt{01KA}} & \raggedright 付値判定法 & \raggedright 小林 27\tabularnewline
+\raggedright \hyperref[etale-cohomology-definition-variety]{variety} & \raggedright \href{https://stacks.math.columbia.edu/tag/03RE}{\texttt{03RE}} & \raggedright 多様体 & \raggedright 三枝 2 「代数多様体」\tabularnewline
+\raggedright \hyperref[constructions-definition-vector-bundle]{vector bundle} & \raggedright \href{https://stacks.math.columbia.edu/tag/01M2}{\texttt{01M2}} & \raggedright ベクトル束 & \raggedright SGA4$\frac12$ 3\tabularnewline
+\raggedright \hyperref[morphisms-definition-very-ample]{very ample} & \raggedright \href{https://stacks.math.columbia.edu/tag/01VM}{\texttt{01VM}} & \raggedright 非常に豊富 & \raggedright 数学75 1\tabularnewline
+\raggedright \hyperref[divisors-definition-Weil-divisor]{Weil divisor} & \raggedright \href{https://stacks.math.columbia.edu/tag/0BE2}{\texttt{0BE2}} & \raggedright Weil 因子 & \raggedright ---\tabularnewline
+\multicolumn{4}{@{}l}{\rule{0pt}{3.2ex}\textbf{エタール・コホモロジー、クリスタル・コホモロジー、Weil コホモロジー}}\\*[3pt]
+\raggedright \hyperref[cohomology-section-cech]{{\v C}ech complex} & \raggedright \href{https://stacks.math.columbia.edu/tag/01ED}{\texttt{01ED}} & \raggedright {\v C}ech 複体 & \raggedright 安藤 250\tabularnewline
+\raggedright \hyperref[more-etale-definition-cohomology-compact-support]{cohomology with compact support} & \raggedright \href{https://stacks.math.columbia.edu/tag/0GJZ}{\texttt{0GJZ}} & \raggedright コンパクト台コホモロジー & \raggedright 三枝 3\tabularnewline
+\raggedright \hyperref[etale-cohomology-definition-constructible]{constructible sheaf} & \raggedright \href{https://stacks.math.columbia.edu/tag/03RW}{\texttt{03RW}} & \raggedright 構成可能層 & \raggedright 斎藤RP 2\tabularnewline
+\raggedright \hyperref[crystalline-definition-modules]{crystal} & \raggedright \href{https://stacks.math.columbia.edu/tag/07IS}{\texttt{07IS}} & \raggedright クリスタル & \raggedright 李 1\tabularnewline
+\raggedright \hyperref[crystalline-definition-crystalline-site]{crystalline site} & \raggedright \href{https://stacks.math.columbia.edu/tag/07IG}{\texttt{07IG}} & \raggedright 結晶サイト & \raggedright 李 1 「クリスタリンサイト」\tabularnewline
+\raggedright \hyperref[weil-section-axioms]{cycle class} & \raggedright \href{https://stacks.math.columbia.edu/tag/0FHA}{\texttt{0FHA}} & \raggedright サイクル類 & \raggedright 三枝 28\tabularnewline
+\raggedright \hyperref[modules-definition-de-rham-complex-morphism-ringed-spaces]{de Rham complex} & \raggedright \href{https://stacks.math.columbia.edu/tag/0FKQ}{\texttt{0FKQ}} & \raggedright ド・ラーム複体 & \raggedright 小林 26 「ド・ラム複体」\tabularnewline
+\raggedright \hyperref[etale-cohomology-section-introduction]{\'etale cohomology} & \raggedright \href{https://stacks.math.columbia.edu/tag/03N2}{\texttt{03N2}} & \raggedright エタール・コホモロジー & \raggedright 斎藤E 1\tabularnewline
+\raggedright \hyperref[etale-cohomology-definition-finite-locally-constant]{finite locally constant} & \raggedright \href{https://stacks.math.columbia.edu/tag/03RU}{\texttt{03RU}} & \raggedright 有限局所定数 & \raggedright 斎藤E 5 「局所定数層」\tabularnewline
+\raggedright \hyperref[equiv-definition-fourier-mukai-functor]{Fourier-Mukai functor} & \raggedright \href{https://stacks.math.columbia.edu/tag/0FYQ}{\texttt{0FYQ}} & \raggedright Fourier--Mukai 関手 & \raggedright ---\tabularnewline
+\raggedright \hyperref[varieties-definition-absolute-frobenius]{Frobenius} & \raggedright \href{https://stacks.math.columbia.edu/tag/03SM}{\texttt{03SM}} & \raggedright Frobenius & \raggedright 安藤 2\tabularnewline
+\raggedright \hyperref[pione-definition-fundamental-group]{fundamental group} & \raggedright \href{https://stacks.math.columbia.edu/tag/0BNC}{\texttt{0BNC}} & \raggedright 基本群 & \raggedright 数学74 1\tabularnewline
+\raggedright \hyperref[pione-definition-galois-category]{Galois category} & \raggedright \href{https://stacks.math.columbia.edu/tag/0BMY}{\texttt{0BMY}} & \raggedright Galois 圏 & \raggedright 斎藤R 7\tabularnewline
+\raggedright \hyperref[etale-cohomology-section-galois-cohomology]{Galois cohomology} & \raggedright \href{https://stacks.math.columbia.edu/tag/0A2M}{\texttt{0A2M}} & \raggedright Galois コホモロジー & \raggedright 三枝 14\tabularnewline
+\raggedright \hyperref[etale-cohomology-definition-geometric-point]{geometric point} & \raggedright \href{https://stacks.math.columbia.edu/tag/03PO}{\texttt{03PO}} & \raggedright 幾何点 & \raggedright SGA4$\frac12$ 13 「幾何学的点」\tabularnewline
+\raggedright \hyperref[derham-definition-hodge-filtration]{Hodge filtration} & \raggedright \href{https://stacks.math.columbia.edu/tag/0FM8}{\texttt{0FM8}} & \raggedright Hodge フィルトレーション & \raggedright ---\tabularnewline
+\raggedright \hyperref[etale-cohomology-section-kunneth]{K\"unneth formula} & \raggedright \href{https://stacks.math.columbia.edu/tag/0F13}{\texttt{0F13}} & \raggedright K\"unneth 公式 & \raggedright 三枝 28 ``unneth''\tabularnewline
+\raggedright \hyperref[trace-section-L-function]{L-function} & \raggedright \href{https://stacks.math.columbia.edu/tag/03UU}{\texttt{03UU}} & \raggedright $L$ 関数 & \raggedright 斎藤E 4\tabularnewline
+\raggedright \hyperref[trace-definition-l-adic-sheaf]{lisse sheaf} & \raggedright \href{https://stacks.math.columbia.edu/tag/03UM}{\texttt{03UM}} & \raggedright lisse 層 & \raggedright 斎藤E 5 ``lisse''\tabularnewline
+\raggedright \hyperref[etale-cohomology-definition-locally-acyclic]{locally acyclic} & \raggedright \href{https://stacks.math.columbia.edu/tag/0GJP}{\texttt{0GJP}} & \raggedright 局所非輪状 & \raggedright ---\tabularnewline
+\raggedright \hyperref[proetale-section-introduction]{pro-\'etale} & \raggedright \href{https://stacks.math.columbia.edu/tag/0966}{\texttt{0966}} & \raggedright pro-エタール & \raggedright ---\tabularnewline
+\raggedright \hyperref[etale-cohomology-theorem-proper-base-change]{proper base change} & \raggedright \href{https://stacks.math.columbia.edu/tag/095T}{\texttt{095T}} & \raggedright 固有基底変換 & \raggedright 三枝 24 「固有底変換」\tabularnewline
+\raggedright \hyperref[trace-section-trace-formula]{trace formula} & \raggedright \href{https://stacks.math.columbia.edu/tag/03SJ}{\texttt{03SJ}} & \raggedright トレース公式 & \raggedright 三枝 28 「跡公式」\tabularnewline
+\raggedright \hyperref[proetale-definition-w-contractible]{w-contractible} & \raggedright \href{https://stacks.math.columbia.edu/tag/0981}{\texttt{0981}} & \raggedright w-可縮 & \raggedright ---\tabularnewline
+\raggedright \hyperref[weil-definition-weil-cohomology-theory]{Weil cohomology theory} & \raggedright \href{https://stacks.math.columbia.edu/tag/0FI2}{\texttt{0FI2}} & \raggedright Weil コホモロジー理論 & \raggedright ---\tabularnewline
+\multicolumn{4}{@{}l}{\rule{0pt}{3.2ex}\textbf{代数空間、代数スタック、変形}}\\*[3pt]
+\raggedright \hyperref[formal-spaces-definition-adic-homomorphism]{adic} & \raggedright \href{https://stacks.math.columbia.edu/tag/0GBR}{\texttt{0GBR}} & \raggedright adic & \raggedright 数学76 2\tabularnewline
+\raggedright \hyperref[spaces-definition-algebraic-space]{algebraic space} & \raggedright \href{https://stacks.math.columbia.edu/tag/025Y}{\texttt{025Y}} & \raggedright 代数空間 & \raggedright 数学76 4\tabularnewline
+\raggedright \hyperref[stacks-introduction-definition-algebraic-stack]{algebraic stack} & \raggedright \href{https://stacks.math.columbia.edu/tag/072R}{\texttt{072R}} & \raggedright 代数スタック & \raggedright 水野 7 「代数的スタック」\tabularnewline
+\raggedright \hyperref[algebraization-section-introduction]{algebraization} & \raggedright \href{https://stacks.math.columbia.edu/tag/0EI6}{\texttt{0EI6}} & \raggedright 代数化 & \raggedright ---\tabularnewline
+\raggedright \hyperref[stacks-more-morphisms-definition-categorical-quotient]{categorical moduli space} & \raggedright \href{https://stacks.math.columbia.edu/tag/0DUG}{\texttt{0DUG}} & \raggedright 圏論的モジュライ空間 & \raggedright ---\tabularnewline
+\raggedright \hyperref[groupoids-quotients-definition-coarse]{coarse quotient} & \raggedright \href{https://stacks.math.columbia.edu/tag/04A2}{\texttt{04A2}} & \raggedright 粗商 & \raggedright 数学72 7 「粗モジュライ」\tabularnewline
+\raggedright \hyperref[decent-spaces-definition-very-reasonable]{decent} & \raggedright \href{https://stacks.math.columbia.edu/tag/03I8}{\texttt{03I8}} & \raggedright 良好 & \raggedright 本訳の造語\tabularnewline
+\raggedright \hyperref[defos-section-introduction]{deformation} & \raggedright \href{https://stacks.math.columbia.edu/tag/08KX}{\texttt{08KX}} & \raggedright 変形 & \raggedright 青木 2\tabularnewline
+\raggedright \hyperref[algebraic-definition-deligne-mumford]{Deligne-Mumford stack} & \raggedright \href{https://stacks.math.columbia.edu/tag/03YO}{\texttt{03YO}} & \raggedright Deligne--Mumford スタック & \raggedright 斎藤RP 9\tabularnewline
+\raggedright \hyperref[schemes-definition-separated]{diagonal} & \raggedright \href{https://stacks.math.columbia.edu/tag/01KK}{\texttt{01KK}} & \raggedright 対角射 & \raggedright 水野 4\tabularnewline
+\raggedright \hyperref[formal-spaces-definition-formal-algebraic-space]{formal algebraic space} & \raggedright \href{https://stacks.math.columbia.edu/tag/0AIM}{\texttt{0AIM}} & \raggedright 形式代数空間 & \raggedright 数学76 4\tabularnewline
+\raggedright \hyperref[restricted-definition-formal-modification]{formal modification} & \raggedright \href{https://stacks.math.columbia.edu/tag/0GDK}{\texttt{0GDK}} & \raggedright 形式的修正 & \raggedright ---\tabularnewline
+\raggedright \hyperref[formal-spaces-section-formal-schemes-EGA]{formal scheme} & \raggedright \href{https://stacks.math.columbia.edu/tag/0AHY}{\texttt{0AHY}} & \raggedright 形式スキーム & \raggedright 数学76 1\tabularnewline
+\raggedright \hyperref[quot-situation-hilb]{Hilbert functor} & \raggedright \href{https://stacks.math.columbia.edu/tag/0CZY}{\texttt{0CZY}} & \raggedright Hilbert 関手 & \raggedright 数学72 7 「Hilbertスキーム」\tabularnewline
+\raggedright \hyperref[more-algebra-definition-topological-ring]{ideal of definition} & \raggedright \href{https://stacks.math.columbia.edu/tag/07E8}{\texttt{07E8}} & \raggedright 定義イデアル & \raggedright 数学76 2\tabularnewline
+\raggedright \hyperref[categories-section-inertia]{inertia} & \raggedright \href{https://stacks.math.columbia.edu/tag/04Z2}{\texttt{04Z2}} & \raggedright 惰性（スタック、群） & \raggedright 斎藤53 5\tabularnewline
+\raggedright \hyperref[artin-definition-limit-preserving]{limit preserving} & \raggedright \href{https://stacks.math.columbia.edu/tag/07XL}{\texttt{07XL}} & \raggedright 極限を保つ；極限保存 & \raggedright ---\tabularnewline
+\raggedright \hyperref[moduli-curves-definition-deligne-mumford]{moduli stack} & \raggedright \href{https://stacks.math.columbia.edu/tag/0E77}{\texttt{0E77}} & \raggedright モジュライスタック & \raggedright 水野 1\tabularnewline
+\raggedright \hyperref[artin-definition-obstruction-theory]{obstruction} & \raggedright \href{https://stacks.math.columbia.edu/tag/07YG}{\texttt{07YG}} & \raggedright 障害 & \raggedright 青木 4\tabularnewline
+\raggedright \hyperref[artin-definition-openness-versality]{openness of versality} & \raggedright \href{https://stacks.math.columbia.edu/tag/07XQ}{\texttt{07XQ}} & \raggedright versal 性の開性 & \raggedright ---\tabularnewline
+\raggedright \hyperref[spaces-definition-immersion]{open subspace} & \raggedright \href{https://stacks.math.columbia.edu/tag/02YU}{\texttt{02YU}} & \raggedright 開部分空間 & \raggedright ---\tabularnewline
+\raggedright \hyperref[pic-definition-picard-functor]{Picard functor} & \raggedright \href{https://stacks.math.columbia.edu/tag/0B9L}{\texttt{0B9L}} & \raggedright Picard 関手 & \raggedright ---\tabularnewline
+\raggedright \hyperref[algebraic-definition-presentation]{presentation} & \raggedright \href{https://stacks.math.columbia.edu/tag/04TI}{\texttt{04TI}} & \raggedright 表示 & \raggedright ---\tabularnewline
+\raggedright \hyperref[formal-defos-definition-prorepresentable]{prorepresentable} & \raggedright \href{https://stacks.math.columbia.edu/tag/06GX}{\texttt{06GX}} & \raggedright プロ表現可能 & \raggedright ---\tabularnewline
+\raggedright \hyperref[quot-situation-quot]{Quot functor} & \raggedright \href{https://stacks.math.columbia.edu/tag/09TR}{\texttt{09TR}} & \raggedright Quot 関手 & \raggedright 青木 2 ``Quot''\tabularnewline
+\raggedright \hyperref[spaces-groupoids-definition-quotient-stack]{quotient stack} & \raggedright \href{https://stacks.math.columbia.edu/tag/044Q}{\texttt{044Q}} & \raggedright 商スタック & \raggedright 水野 7\tabularnewline
+\raggedright \hyperref[algebraic-definition-representable-by-algebraic-spaces]{representable by algebraic spaces} & \raggedright \href{https://stacks.math.columbia.edu/tag/02ZW}{\texttt{02ZW}} & \raggedright 代数空間によって表現可能 & \raggedright ---\tabularnewline
+\raggedright \hyperref[stacks-properties-definition-residual-gerbe]{residual gerbe} & \raggedright \href{https://stacks.math.columbia.edu/tag/06MU}{\texttt{06MU}} & \raggedright 剰余 gerbe & \raggedright ---\tabularnewline
+\raggedright \hyperref[restricted-definition-rig-etale]{rig-\'etale} & \raggedright \href{https://stacks.math.columbia.edu/tag/0AQM}{\texttt{0AQM}} & \raggedright rig-エタール & \raggedright ---\tabularnewline
+\raggedright \hyperref[groupoids-definition-stabilizer-groupoid]{stabilizer} & \raggedright \href{https://stacks.math.columbia.edu/tag/0236}{\texttt{0236}} & \raggedright 安定化群 & \raggedright 数学72 7\tabularnewline
+\raggedright \hyperref[moduli-curves-definition-stable]{stable curve} & \raggedright \href{https://stacks.math.columbia.edu/tag/0E75}{\texttt{0E75}} & \raggedright 安定曲線 & \raggedright 数学72 1\tabularnewline
+\raggedright \hyperref[formal-defos-definition-tangent-space]{tangent space} & \raggedright \href{https://stacks.math.columbia.edu/tag/06IG}{\texttt{06IG}} & \raggedright 接空間 & \raggedright 金城 8\tabularnewline
+\raggedright \hyperref[formal-spaces-definition-weakly-admissible]{topologically nilpotent} & \raggedright \href{https://stacks.math.columbia.edu/tag/0AMV}{\texttt{0AMV}} & \raggedright 位相的冪零 & \raggedright ---\tabularnewline
+\raggedright \hyperref[artin-definition-versal-formal-object]{versal} & \raggedright \href{https://stacks.math.columbia.edu/tag/0CXJ}{\texttt{0CXJ}} & \raggedright versal & \raggedright ---\tabularnewline
+\end{longtable}}
+
+\noindent
+{\small 用語の選択、文献と参照の確認、執筆：Claude Opus 5.6（Anthropic）、effort high、2026年12月23日。語数は本書の全文についてプログラムで数えた。最終稿で本文に合わせた校訂：Claude Opus 5.6、effort max。\par}

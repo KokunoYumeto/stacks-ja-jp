@@ -1,32 +1,58 @@
 # Stacks Project 日本語訳
 
-英文 Stacks Project（固定版 `a04446e57ec1fbc252a871afcec7752fb2807b14`）全116章の非公式日本語訳です。編集可能な LaTeX、全文 PDF（7,237ページ）、オンライン閲覧版があります。
+[Stacks Project](https://stacks.math.columbia.edu/) は，代数スタックと，それを定義するために必要な代数幾何を扱う，公開の参考書である。ここにあるのはその完全な
+日本語訳で，116章，用語索引，参考文献からなり，全7332ページ，英語の原書の2026年12月17日の改訂 [`c304430680`](https://github.com/stacks/stacks-project/tree/c304430680067bbf297f5de395d173e0d2e42e3a) に
+もとづく。
 
-[全116章をオンラインで読む](https://kokunoyumeto.github.io/stacks-zh-hans-cn/ja/index.html) · [言語・版を選ぶ](https://kokunoyumeto.github.io/stacks-zh-hans-cn/)
+**[全巻を読む（PDF）](https://github.com/KokunoYumeto/stacks-ja-jp/releases/download/ja-jp-2026.12.23-c304430-r1/Stacks_Project_ja-JP_116_Chapters_2026-12-23.pdf)** ・ [2026年12月23日版](https://github.com/KokunoYumeto/stacks-ja-jp/releases/tag/ja-jp-2026.12.23-c304430-r1) ・ [各章のソース](editions/2026-12-23-c304430/src/)
 
-## 制作方法
+翻訳は AI によるものである。訳文と原書が食い違うときは，英語の原書が正しい。誤りに気づいたら
+[issues](https://github.com/KokunoYumeto/stacks-ja-jp/issues) で知らせてほしい。
 
-翻訳は AI によるものです。[翻訳選択の索引](review/translation-choices/README.md)から、原文・訳文の箇所、実際に参照した用語の用例、理由、代案、不確実性を確認できます。直接の用例、間接的な根拠、モデルに基づく暫定判断を区別しています。公開索引の範囲は限定的で、全章の全表現を監査済みとするものではありません。英文の数学的な勘誤候補と独自の追加内容は、翻訳選択とは別に記録しています。この説明文とウェブ変換は OpenAI Codex（GPT-6 Astra、Ultra effort）によるもので、元の翻訳と既存修正の制作記録は各版に保持されています。
+## 2026年12月23日版の内容
 
-## 現状
+- 12月8日から17日にかけて，Stacks Project は74章を訂正した。その大半は数学上の訂正である。これらをすべて対応する箇所に
+  取り入れた。変更854箇所，追加202箇所，削除89箇所（[一覧](editions/2026-12-23-c304430/CHANGES_2026-12.tsv)）。
+- 一つの用語には全巻を通して一つの訳語を用いる。本書で定義される1431の用語を，全巻の本文と照らし合わせた。
+- 他の章を引くときは，その章の本書での題を示す。本文や式に残っていた英語の語句を訳した。英語の原書で章の名と番号が合わない
+  13箇所の参照は，正しい箇所を指すように改めた（[一覧](editions/2026-12-23-c304430/REFERENCES_CORRECTED.tsv)）。
+- 巻末に二つの付録を加えた。用語集は主な用語333語を Stacks Project のタグと日本語の文献とともに掲げ，「記法と規約」は本書の記法と
+  翻訳にあたって定めたことをまとめる。索引は，定義のある用語を英語と並べる。
 
-全章の訳文がありますが、全表現の用語正規化や、専門家による全面的な人手の査読は完了していません。代数幾何の専門家による訂正・検討を歓迎します。
+PDF はエラーなしで組版され，参照はすべて解決し，欠けた文字はない。
 
-## 内容
+## ダウンロード
 
-1. [全文 PDF（7,237ページ）](https://github.com/KokunoYumeto/stacks-ja-jp/releases/download/ja-jp-2026.09.19-full116-r1/00_Stacks_Project_ja-JP_Cumulative_116_Chapters.pdf)
-2. [全文を含む累積 LaTeX](https://github.com/KokunoYumeto/stacks-ja-jp/releases/download/ja-jp-2026.09.19-full116-r1/01_Stacks_Project_ja-JP_Cumulative_116_Chapters.tex)
-3. [完全な編集可能ソースとビルド資料](https://github.com/KokunoYumeto/stacks-ja-jp/releases/download/ja-jp-2026.09.19-full116-r1/02_Stacks_Project_ja-JP_Complete_116_Chapter_Source.zip)
-4. [章別 LaTeX](editions/2026-09-19-full116/src/)
+| ファイル | 内容 |
+|---|---|
+| [Stacks_Project_ja-JP_116_Chapters_2026-12-23.pdf](https://github.com/KokunoYumeto/stacks-ja-jp/releases/download/ja-jp-2026.12.23-c304430-r1/Stacks_Project_ja-JP_116_Chapters_2026-12-23.pdf) | 全巻 |
+| [Stacks_Project_ja-JP_116_Chapters_2026-12-23.tex](https://github.com/KokunoYumeto/stacks-ja-jp/releases/download/ja-jp-2026.12.23-c304430-r1/Stacks_Project_ja-JP_116_Chapters_2026-12-23.tex) | 全巻を収めた一つの LaTeX ファイル |
+| [Stacks_Project_ja-JP_116_Chapters_2026-12-23_source.zip](https://github.com/KokunoYumeto/stacks-ja-jp/releases/download/ja-jp-2026.12.23-c304430-r1/Stacks_Project_ja-JP_116_Chapters_2026-12-23_source.zip) | 各章のソース，本の枠組み，組版の手順 |
+| [CHANGES_2026-12.tsv](https://github.com/KokunoYumeto/stacks-ja-jp/releases/download/ja-jp-2026.12.23-c304430-r1/CHANGES_2026-12.tsv) | 2026年12月の変更の一覧（章，命題，タグ，変更前と変更後の英語） |
 
-ウェブ版には章一覧、相互参照、対応箇所への言語切替があります。言語切替で選べる AI 統合英語版は翻訳版とは異なる数学的な版で、章の対応は内容の同一性を保証しません。数式表示には固定バージョンの部品をネットワークから読み込みます。未対応の一部の TeX はコードとして保持しているため、PDF と LaTeX も参照してください。以前の公開版は[リリース一覧](https://github.com/KokunoYumeto/stacks-ja-jp/releases)から引き続き利用できます。
+組版の手順は[この版の説明](editions/2026-12-23-c304430/README.md)にある。
 
-## 出典とクレジット
+## オンラインで読む
 
-- The Stacks project authors, [The Stacks Project](https://stacks.math.columbia.edu/)（[固定版 `a04446e5`](https://github.com/stacks/stacks-project/tree/a04446e57ec1fbc252a871afcec7752fb2807b14)）。
-- この翻訳は公式版ではなく、Stacks Project による承認も意味しません。
-- [以前の英語説明（履歴）](README.before-reader-20260922.en.md)。
+[五か国語のオンライン版](https://kokunoyumeto.github.io/stacks-reader/)には，英語，フランス語，中国語，日本語，韓国語があり，原書のタグも付いている。いまはまだ2026年7月28日の
+本文で，更新の準備中である。
 
-## ライセンス
+## 以前の版
 
-原典の GNU Free Documentation License 1.2 以降の条件を継承します。
+- [2026年9月19日版](https://github.com/KokunoYumeto/stacks-ja-jp/releases/tag/ja-jp-2026.09.19-full116-r1)，2026年7月28日の改訂 `a04446e57e` による
+  （[ソース](editions/2026-09-19-full116/)）。
+
+## 出典と謝辞
+
+- 原書：[Stacks Project](https://stacks.math.columbia.edu/)，Aise Johan de Jong および [CONTRIBUTORS](editions/2026-12-23-c304430/CONTRIBUTORS) に掲げる人々。
+- 最初の翻訳（2026年9月）：OpenAI Codex，GPT-5.6 Sol，推論強度 ultra。
+- 2026年12月23日版：変更箇所の翻訳と読み直し，用語集と記法の付録は Claude Opus 5.6（Anthropic），推論強度 high。方法，訳語の統一，組版，検査は
+  Claude Opus 5.6，推論強度 max。
+- 他の言語の翻訳：[フランス語](https://github.com/KokunoYumeto/stacks-fr)，[中国語](https://github.com/KokunoYumeto/stacks-zh-hans-cn)，[韓国語](https://github.com/KokunoYumeto/stacks-ko-kr)。
+
+この翻訳は独立したもので，Stacks Project の公式の出版物ではなく，その承認も受けていない。
+
+## 許諾
+
+原書と同じく，GNU 自由文書利用許諾契約書（GNU Free Documentation License）第1.2版，またはそれ以降の版。変更不可部分，表表紙文，裏表紙文は
+ない。全文は [COPYING](editions/2026-12-23-c304430/COPYING) にある。

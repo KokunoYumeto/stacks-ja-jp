@@ -1,0 +1,63 @@
+% 日本語版の付録：記法と規約。用語集の後、最後の \bibliography{my} の前に置く。\usepackage{longtable} が要る。
+\chapter*{日本語版の付録：記法と規約}
+\phantomsection
+\label{appendix-notation}
+
+\noindent
+この付録は Stacks Project の本文ではない。本書が全体で前提とすること、翻訳にあたって定めたこと、EGA や SGA と異なる書き方をまとめる。
+
+\bigskip\noindent
+\textbf{Stacks Project から来るもの。}
+
+\smallskip\noindent
+枠組みは「\hyperref[conventions-section-phantom]{規約}」の章が定める。選択公理を伴う Zermelo--Fraenkel 集合論を用い、宇宙は用いない（第 \ref{conventions-section-sets} 節）。圏の対象は集合をなし、例外として認める「大きい」圏は『圏論』の注 \ref{categories-remark-big-categories} に列挙する。環は単位元をもつ可換環、加群は単位的である（第 \ref{conventions-section-algebra} 節）。数の集合は太字で書き、$\mathbf{N} = \{1, 2, 3, \ldots\}$ は $0$ を含まない（第 \ref{conventions-section-notation} 節）。
+
+\smallskip\noindent
+スキームに分離性は仮定しない（『スキーム』の定義 \ref{schemes-definition-scheme}）。多様体とは体上の整、分離的、有限型のスキームであり、体が代数閉であることは仮定しない（『多様体』の定義 \ref{varieties-definition-variety}）。代数空間と代数スタックは fppf 位相によって、分離性の条件なしに定義する（『代数空間』の定義 \ref{spaces-definition-algebraic-space}、『代数スタック』の定義 \ref{algebraic-definition-algebraic-stack}）。
+
+\bigskip\noindent
+\textbf{翻訳にあたって定めたこと。}
+
+\begin{itemize}
+\item \emph{式。}式は原文のままで、式の中の語だけを日本語にしてある（「および」、「かつ」、「のとき」、「ただし」）。
+\item \emph{作用素。}$\Hom$、$\Ext$、$\text{Tor}$、$\Spec$、$\text{Proj}$、$\Ker$、$\Coker$、$\lim$、$\colim$、$\text{Supp}$、$\text{Ass}$ などは原文のまま用いる。$\text{length}$（長さ）、$\text{depth}$（深さ）、$\text{height}$（高さ）、$\text{rank}$（階数）、$\text{codim}$（余次元）、$\text{trdeg}$（超越次数）も同様である。$\text{Equalizer}$ は $\text{等化子}$ と書く。
+\item \emph{圏の名。}$\textit{Sets}$、$\Sch$、$\textit{Mod}$、$\textit{Ab}$、$\QCoh$、$\textit{Coh}$、$\Sh$、$\textit{PSh}$ などは原文のまま用いる。
+\item \emph{極限。}$\lim$ を極限、$\colim$ を余極限と呼ぶ。EGA の射影極限、帰納極限にあたる。
+\item \emph{整。}英語の \emph{integral} には二つの意味がある。環準同型や射が「整」であるとは各元が整従属であることをいい、スキームや代数空間が「整」であるとは既約かつ被約であることをいう。日本語でも同じ語を用いるので、何について言っているかで区別する。
+\item \emph{完全。}\emph{exact}（完全列）、\emph{perfect}（完全体、完全複体）、\emph{complete intersection}（完全交叉）はすべて「完全」と訳す。位相や付値について \emph{complete} は「完備」である。
+\item \emph{分離的。}\emph{separated}（射やスキーム）と \emph{separable}（体の拡大や多項式）はどちらも「分離的」と訳す。
+\item \emph{切断。}層の \emph{section} も、複体の \emph{truncation} も「切断」と訳す。
+\item \emph{押し出し。}圏の \emph{pushout} と、サイクルや層の \emph{pushforward} の両方に用いる。層については「順像」が普通である。
+\item \emph{射影と入射。}\emph{projective} な加群は射影加群、\emph{injective} な加群は入射加群である。写像が \emph{injective} であることは「単射」という。
+\item \emph{参照と番号。}章、節、命題の位置と番号は英語の原文と同じである。ほかの章への参照は『可換代数』の補題 \ldots のように章の名を先に書く。Stacks Project のタグは本文には印刷していない。主な定義のタグは\hyperref[appendix-glossary]{用語集}にある。
+\item \emph{省略された証明。}「省略する」、「証明は省略する」は原文の \emph{Omitted} の訳であり、証明を省いているのは原文である。
+\item \emph{人名。}人名と人名による語はラテン文字で書く（Noether、Hensel、Galois）。永田、米田、アーベル、ド・ラームなどは日本語で書く。
+\end{itemize}
+
+\bigskip\noindent
+\textbf{EGA、SGA と異なる書き方。}
+
+\smallskip\noindent
+右の欄は EGA、SGA の書き方である。日本語の語は本刊行者による EGA の日本語訳で用いたもの、斜体はフランス語の原語である。
+
+{\small
+\setlength{\LTleft}{0pt}\setlength{\LTright}{0pt plus 1fill}\setlength{\tabcolsep}{4pt}
+\begin{longtable}{@{}p{0.40\textwidth}p{0.52\textwidth}@{}}
+\textbf{本書} & \textbf{EGA、SGA}\\[2pt]\hline\endhead
+\raggedright スキーム；分離的なスキーム & \raggedright 前スキーム（\emph{préschéma}）；スキーム（EGA I, 2.1.2, 5.4.1）\tabularnewline
+\raggedright 極限 $\lim$；余極限 $\colim$ & \raggedright 射影極限 $\varprojlim$；帰納極限 $\varinjlim$\rule[-1.4ex]{0pt}{0pt}\tabularnewline
+\raggedright 逆系 & \raggedright 射影系（\emph{système projectif}）\tabularnewline
+\raggedright Noether 環 & \raggedright ネーター環\tabularnewline
+\raggedright $\text{depth}(M)$、$\text{length}(M)$ & \raggedright $\mathrm{prof}(M)$、$\mathrm{long}(M)$（EGA $0_{\mathrm{IV}}$, 16.4.5, 16.1.3）\tabularnewline
+\raggedright $\text{height}(\mathfrak p)$、$\text{trdeg}_k(K)$ & \raggedright $\mathrm{ht}(\mathfrak p)$、$\mathrm{deg.tr}_k K$（EGA $0_{\mathrm{IV}}$, 16.1.3; IV, 3.4.9）\tabularnewline
+\raggedright $\kappa(x)$ & \raggedright $\boldsymbol{k}(x)$（EGA $0_{\mathrm{I}}$, 5.5.1）\tabularnewline
+\raggedright Nagata 環 & \raggedright \emph{anneau universellement japonais}（EGA IV, 7.7.2）\tabularnewline
+\raggedright 有効 Cartier 因子（閉部分スキーム） & \raggedright \emph{diviseur positif}（EGA IV, 21.1.6）\tabularnewline
+\raggedright スキーム論的像 & \raggedright 前スキームの閉像（\emph{image fermée}、EGA I, 9.5.3）\tabularnewline
+\raggedright 普遍単射 & \raggedright 根基的（\emph{radiciel}）\tabularnewline
+\raggedright 狭義変換 & \raggedright \emph{transformé pur}（SGA 7, X, 2.6）\tabularnewline
+\raggedright サイト：圏と被覆の集合の組（『サイトと層』の定義 \ref{sites-definition-site}） & \raggedright サイト：篩（ふるい）で与えられた位相を備えた圏（SGA 4, II, 1.1.5）\tabularnewline
+\end{longtable}}
+
+\noindent
+{\small 執筆と確認：Claude Opus 5.6（Anthropic）、effort high、2026年12月23日。最終稿で本文に合わせた校訂：Claude Opus 5.6、effort max。\par}
